@@ -109,3 +109,23 @@ USER_AGENT = (
     "Mozilla/5.0 (compatible; ApartmentHunterBot/1.0; "
     "+https://github.com/matheusmkoch-collab/apartment-hunter)"
 )
+
+# Discovery skips these outright: big portals (anti-bot protection, or simply
+# out of scope -- Discovery looks for individual agencies, not aggregators),
+# short-term/room marketplaces, and generic non-real-estate noise a search
+# engine can still surface.
+BLOCKED_DOMAINS = [
+    "idealista.com", "fotocasa.es", "habitaclia.com", "yaencontre.com",
+    "pisos.com", "indomio.es", "spainhouses.net", "milanuncios.com",
+    "enalquiler.com", "housfy.com", "properstar.com", "trovimap.com",
+    "wallapop.com", "badi.com", "spotahome.com", "housinganywhere.com",
+    "uniplaces.com", "nestpick.com", "flatio.com", "airbnb.com", "airbnb.es",
+    "barcelona-home.com",
+    "google.com", "facebook.com", "instagram.com", "twitter.com", "x.com",
+    "youtube.com", "linkedin.com", "pinterest.com", "tiktok.com",
+    "wikipedia.org", "tripadvisor.com",
+]
+
+# Already covered by Tier 1 with hand-written scrapers; Discovery shouldn't
+# add a second, lower-fidelity Tier 2 entry for the same site.
+OWN_DOMAINS = ["selektaproperties.com", "aproperties.es"]

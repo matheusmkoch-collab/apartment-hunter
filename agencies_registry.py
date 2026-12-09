@@ -33,6 +33,12 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def save_agencies(agencies):
+    with open(REGISTRY_PATH, "w", encoding="utf-8") as f:
+        json.dump(agencies, f, indent=2, sort_keys=False, ensure_ascii=False)
+        f.write("\n")
+
+
 def load_agencies():
     with open(REGISTRY_PATH, encoding="utf-8") as f:
         agencies = json.load(f)
