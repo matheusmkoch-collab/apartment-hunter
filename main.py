@@ -22,9 +22,6 @@ STATE_FILES = ["health.json"] + [f"seen_{m.SOURCE}.json" for m in SOURCE_MODULES
 
 
 def run(silent=False):
-    if not silent:
-        notify.notify_text("✅ Test message - Telegram wiring confirmed. Remove this line after seeing it arrive.")
-
     health_state = health.load()
     any_new = False
 
