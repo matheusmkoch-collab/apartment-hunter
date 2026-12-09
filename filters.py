@@ -23,6 +23,9 @@ def evaluate(listing):
     if listing.get("rented") or _contains_phrase(full_text, config.ALREADY_RENTED_PHRASES):
         reasons.append("already rented")
 
+    if _contains_phrase(full_text, config.SALE_PHRASES):
+        reasons.append("for sale, not for rent")
+
     if not config.SEASONAL_OK and _contains_phrase(full_text, config.SEASONAL_PHRASES):
         reasons.append("seasonal/temporada, long-term only")
 

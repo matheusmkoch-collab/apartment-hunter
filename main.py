@@ -10,10 +10,9 @@ import argparse
 import sys
 
 import dedupe
-import filters
 import git_sync
 import health
-import notify
+import pipeline
 from sources import aproperties, selekta
 
 SOURCE_MODULES = [selekta, aproperties]
@@ -39,25 +38,7 @@ def run(silent=False):
         health.record_success(health_state, source, len(listings))
         print(f"[{source}] fetched {len(listings)} listing(s)")
 
-        for listing in listings:
-            result = filters.evaluate(listing)
-            if not result["accepted"]:
-                continue
-            listing["district"] = result["district"]
-
-            is_new, price_drop_from = dedupe.check(seen, listing["id"], listing["price"])
-            should_notify = (is_new or price_drop_from is not None) and not silent
-
-            if is_new or price_drop_from is not None:
-                if should_notify:
-                    try:
-                        notify.notify_listing(listing, result["flags"], price_drop_from=price_drop_from)
-                        any_new = True
-                    except Exception as exc:  # noqa: BLE001
-                        print(f"[{source}] notify failed: {exc}", file=sys.stderr)
-                        continue  # don't mark as seen if we couldn't tell the user
-                dedupe.record(seen, listing["id"], listing["price"])
-
+        any_new |= pipeline.process_source(source, listings, seen, silent)
         dedupe.save(source, seen)
 
     health.check_and_alert(health_state)

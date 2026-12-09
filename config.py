@@ -85,6 +85,11 @@ EXCLUDED_TYPE_PHRASES = [
 # Taxonomy-level type slugs to exclude outright (used by sources that expose a clean type field).
 EXCLUDED_TYPE_SLUGS = ["oficina", "local", "garaje", "trastero", "habitacion"]
 
+# For sale, not for rent. Tier 2 sitemap sources can mix both in one feed.
+# Deliberately multi-word (not the bare word "venta", which also shows up
+# inside unrelated words/phrases) -- same lesson as the "rented" trap below.
+SALE_PHRASES = ["en venta", "piso venta", "casa venta", "en venda", "for sale"]
+
 SEASONAL_PHRASES = [
     "seasonal rental", "temporada", "vacacional", "short-term rental", "short term let",
 ]
