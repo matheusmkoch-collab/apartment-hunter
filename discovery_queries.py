@@ -1,5 +1,5 @@
 """The pool of search queries Discovery rotates through, 24 per run, twice a
-day (48/day = ~1440/month, comfortably under Brave's free 2,000/month cap).
+day (48/day, comfortably under Google Custom Search's free ~100/day cap).
 Generated from our allowed districts so we keep searching areas we actually
 care about, in both Spanish and Catalan since many agency sites are
 Catalan-only.
