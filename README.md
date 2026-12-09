@@ -17,10 +17,10 @@ needs to stay on.
   the site's XML sitemap (`agencies_registry.py` has the full schema). Runs
   every 15 minutes.
 - **Discovery** (`main_discovery.py` + `discovery_queries.py` +
-  `discovery_probe.py`): searches Google Custom Search (24 rotating queries
-  per run, twice a day, ~1,440/month -- under the free ~3,000/month cap) for
-  Barcelona rental agencies, skips known portals/marketplaces
-  (`config.BLOCKED_DOMAINS`)
+  `discovery_probe.py`): searches via [Serper.dev](https://serper.dev) (24
+  rotating queries per run, twice a day, ~1,440/month -- under the free
+  2,500-query cap, no card) for Barcelona rental agencies, skips known
+  portals/marketplaces (`config.BLOCKED_DOMAINS`)
   and anything already in the registry, and tests each new domain: plain
   HTML first (auto-derives an `href_pattern` from matching listing cards),
   then its XML sitemap (auto-derives a rental-keyword `url_pattern`). What
@@ -53,12 +53,10 @@ Settings → Secrets and variables → Actions:
 
 - `TELEGRAM_BOT_TOKEN`
 - `TELEGRAM_CHAT_ID`
-- `GOOGLE_SEARCH_API_KEY` and `GOOGLE_SEARCH_ENGINE_ID` (both needed for
-  Discovery; without them that workflow logs a message and exits -- Tier 1
-  and Tier 2 work fine without it). Free: create a Programmable Search
-  Engine at programmablesearchengine.google.com configured to search the
-  whole web (not one site) for the engine ID, and enable the "Custom Search
-  API" in a Google Cloud project for the key.
+- `SERPER_API_KEY` (needed for Discovery; without it that workflow logs a
+  message and exits -- Tier 1 and Tier 2 work fine without it). Free: sign
+  up at serper.dev (2,500 free queries, no card), copy the API key from the
+  dashboard.
 
 Also: Settings → Actions → General → Workflow permissions → **Read and write
 permissions** (so the bot can save what it has already seen).
@@ -84,4 +82,4 @@ registry/state still update).
 Locally: `pip install -r requirements.txt`, then
 `TELEGRAM_BOT_TOKEN=... TELEGRAM_CHAT_ID=... python main.py` (or
 `python main_tier2.py`, or
-`GOOGLE_SEARCH_API_KEY=... GOOGLE_SEARCH_ENGINE_ID=... python main_discovery.py`).
+`SERPER_API_KEY=... python main_discovery.py`).

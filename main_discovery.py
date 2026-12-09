@@ -1,10 +1,10 @@
-"""Discovery: looks for new Barcelona rental agencies via the Google Custom
-Search JSON API, tests each one found (plain HTML, then sitemap), adds what
-works to agencies.json, and tells me on Telegram what it added and what it
+"""Discovery: looks for new Barcelona rental agencies via the Serper.dev
+search API, tests each one found (plain HTML, then sitemap), adds what works
+to agencies.json, and tells me on Telegram what it added and what it
 discarded.
 
 Runs 24 queries per call (rotating through discovery_queries.QUERY_POOL),
-twice a day, to stay comfortably under Google's free ~100 queries/day cap.
+twice a day, to stay comfortably under Serper's free 2,500-query cap.
 
 Usage: python main_discovery.py [--silent]
 """
@@ -19,9 +19,9 @@ import agencies_registry
 import config
 import discovery_probe
 import git_sync
-import google_search
 import health
 import notify
+import serper_search
 from discovery_queries import QUERY_POOL
 
 STATE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "discovery_state.json")
@@ -61,7 +61,7 @@ def gather_candidates(queries):
     candidates = []
     for query in queries:
         try:
-            urls = google_search.search(query)
+            urls = serper_search.search(query)
         except Exception as exc:  # noqa: BLE001
             print(f"[discovery] search failed for {query!r}: {exc}", file=sys.stderr)
             continue
@@ -71,13 +71,13 @@ def gather_candidates(queries):
                 continue
             seen_domains.add(domain)
             candidates.append((domain, url))
-        time.sleep(google_search.RATE_LIMIT_PAUSE_SECONDS)
+        time.sleep(serper_search.RATE_LIMIT_PAUSE_SECONDS)
     return candidates
 
 
 def run(silent=False):
-    if not os.environ.get("GOOGLE_SEARCH_API_KEY") or not os.environ.get("GOOGLE_SEARCH_ENGINE_ID"):
-        print("[discovery] GOOGLE_SEARCH_API_KEY/GOOGLE_SEARCH_ENGINE_ID not set, skipping this run.", file=sys.stderr)
+    if not os.environ.get("SERPER_API_KEY"):
+        print("[discovery] SERPER_API_KEY not set, skipping this run.", file=sys.stderr)
         return
 
     state = load_state()
