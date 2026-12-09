@@ -1,1 +1,138 @@
-[]
+[
+  {
+    "name": "Alquiler de Larga Estancia en Barcelona",
+    "scraper_type": "generic",
+    "list_url": "https://all4flat.com/collections/pisos-larga-estancia?srsltid=AY6E960xxeT56vThwJBEieJePIHSRQQ-i9DuiHToUKCQuIThLAux0BQu",
+    "href_pattern": "/products/",
+    "crawl_delay_seconds": 2,
+    "slug": "alquiler-de-larga-estancia-en-barcelona"
+  },
+  {
+    "name": "Rightplace.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.rightplace.es/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "rightplace-es"
+  },
+  {
+    "name": "La mejor alternativa a las agencias de alquiler en Barcelona",
+    "scraper_type": "generic",
+    "list_url": "https://www.zazume.com/es/agencia-alquiler/barcelona",
+    "href_pattern": "/es/vivienda/",
+    "crawl_delay_seconds": 2,
+    "slug": "la-mejor-alternativa-a-las-agencias-de-alquiler-en-barcelona"
+  },
+  {
+    "name": "Atbarcelona.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.atbarcelona.es/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "atbarcelona-es"
+  },
+  {
+    "name": "Monthly Rentals in Barcelona",
+    "scraper_type": "generic",
+    "list_url": "https://www.atemporalbarcelona.es/en",
+    "href_pattern": "/en/",
+    "crawl_delay_seconds": 2,
+    "slug": "monthly-rentals-in-barcelona"
+  },
+  {
+    "name": "Puntohabitat.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://puntohabitat.es/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "puntohabitat-es"
+  },
+  {
+    "name": "Bcnliving.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://bcnliving.es/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "bcnliving-es"
+  },
+  {
+    "name": "Fincasalmendros.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.fincasalmendros.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "fincasalmendros-com"
+  },
+  {
+    "name": "Forcadell.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://forcadell.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "forcadell-com"
+  },
+  {
+    "name": "Pisos en alquiler en Gracia, Barcelona",
+    "scraper_type": "generic",
+    "list_url": "https://www.equinoxuh.com/es/alquiler/pisos/cataluna/barcelona/gracia",
+    "href_pattern": "/es/",
+    "crawl_delay_seconds": 2,
+    "slug": "pisos-en-alquiler-en-gracia-barcelona"
+  },
+  {
+    "name": "Caterina.House",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://caterina.house/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "caterina-house"
+  },
+  {
+    "name": "Agenciabcn.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://agenciabcn.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "agenciabcn-com"
+  },
+  {
+    "name": "Immobiliariasantmarti.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.immobiliariasantmarti.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "immobiliariasantmarti-com"
+  },
+  {
+    "name": "Novapuerta.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://novapuerta.com/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "novapuerta-com"
+  },
+  {
+    "name": "Bcn Advisors.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.bcn-advisors.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "bcn-advisors-com"
+  },
+  {
+    "name": "Diagonal111.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.diagonal111.com/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "diagonal111-com"
+  },
+  {
+    "name": "80 flats for rent in El Poblenou",
+    "scraper_type": "generic",
+    "list_url": "https://english.habitaclia.com/rent/flats/barcelona-province/barcelona-capital/sant-marti/el-poblenou/s",
+    "href_pattern": "/rental/",
+    "crawl_delay_seconds": 2,
+    "slug": "80-flats-for-rent-in-el-poblenou"
+  }
+]
