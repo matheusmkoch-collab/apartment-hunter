@@ -6,24 +6,24 @@
       "status": "added"
     },
     "all4flat.com": {
-      "agency_slug": "alquiler-de-larga-estancia-en-barcelona",
-      "checked_at": "2026-12-09T20:43:31.355367+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/products/'), too generic to trust",
+      "status": "rejected"
     },
     "atbarcelona.es": {
-      "agency_slug": "atbarcelona-es",
-      "checked_at": "2026-12-09T20:43:53.842429+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: 20 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
+      "status": "rejected"
     },
     "atemporalbarcelona.es": {
-      "agency_slug": "monthly-rentals-in-barcelona",
-      "checked_at": "2026-12-09T20:43:56.991723+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/en/'), too generic to trust (this is the one that sent 40 false alerts)",
+      "status": "rejected"
     },
     "bcn-advisors.com": {
-      "agency_slug": "bcn-advisors-com",
-      "checked_at": "2026-12-09T21:25:42.793516+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:56:35.933996+00:00",
+      "reason": "identical templated values (500000, 40m2) repeated across every neighbourhood page -- marketing placeholder content, not real individual listings",
+      "status": "rejected"
     },
     "bcnliving.es": {
       "agency_slug": "bcnliving-es",
@@ -36,9 +36,9 @@
       "status": "rejected"
     },
     "caterina.house": {
-      "agency_slug": "caterina-house",
-      "checked_at": "2026-12-09T21:07:00.653677+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: 8 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
+      "status": "rejected"
     },
     "coldwellbanker.es": {
       "checked_at": "2026-12-09T21:06:48.107669+00:00",
@@ -46,9 +46,9 @@
       "status": "rejected"
     },
     "diagonal111.com": {
-      "agency_slug": "diagonal111-com",
-      "checked_at": "2026-12-09T21:25:52.915819+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: 4 URL(s) mentioned rental keywords, but only 0/4 sampled pages actually looked like a listing",
+      "status": "rejected"
     },
     "doncasa.com": {
       "checked_at": "2026-12-09T21:06:38.206362+00:00",
@@ -66,14 +66,14 @@
       "status": "rejected"
     },
     "equinoxuh.com": {
-      "agency_slug": "pisos-en-alquiler-en-gracia-barcelona",
-      "checked_at": "2026-12-09T21:06:54.507967+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/es/'), too generic to trust",
+      "status": "rejected"
     },
     "fincasalmendros.com": {
-      "agency_slug": "fincasalmendros-com",
-      "checked_at": "2026-12-09T21:02:34.079960+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: 16 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
+      "status": "rejected"
     },
     "fincaseva.com": {
       "checked_at": "2026-12-09T21:02:24.530038+00:00",
@@ -106,9 +106,9 @@
       "status": "rejected"
     },
     "immobiliariasantmarti.com": {
-      "agency_slug": "immobiliariasantmarti-com",
-      "checked_at": "2026-12-09T21:25:22.083147+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: 51 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
+      "status": "rejected"
     },
     "inmobiliaria.com": {
       "checked_at": "2026-12-09T21:03:33.662167+00:00",
@@ -131,14 +131,14 @@
       "status": "rejected"
     },
     "novapuerta.com": {
-      "agency_slug": "novapuerta-com",
-      "checked_at": "2026-12-09T21:25:26.944309+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:56:35.933996+00:00",
+      "reason": "all listings found are in Sevilla, not Barcelona -- not relevant to this project",
+      "status": "rejected"
     },
     "puntohabitat.es": {
-      "agency_slug": "puntohabitat-es",
-      "checked_at": "2026-12-09T20:44:30.586162+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: sitemap found but only 0 rental-looking URL(s)",
+      "status": "rejected"
     },
     "reddit.com": {
       "checked_at": "2026-12-09T20:44:01.081268+00:00",
@@ -176,9 +176,9 @@
       "status": "rejected"
     },
     "zazume.com": {
-      "agency_slug": "la-mejor-alternativa-a-las-agencias-de-alquiler-en-barcelona",
-      "checked_at": "2026-12-09T20:43:44.039999+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:36:43.959859+00:00",
+      "reason": "re-validated after discovery_probe.py content-check fix: only 2 plausible listing card(s) found",
+      "status": "rejected"
     }
   },
   "query_index": 24

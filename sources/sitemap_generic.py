@@ -85,14 +85,26 @@ def fetch_listings(agency, sitemap_seen):
         try:
             soup = BeautifulSoup(_get(url), "html.parser")
             text = _page_text(soup)
+            price = heuristics.parse_price(text)
+            size_m2 = heuristics.parse_size_m2(text)
+            bedrooms = heuristics.parse_bedrooms(text)
+            # A URL matching a rental keyword doesn't mean it's a listing --
+            # a landing page ("rent long-term in Barcelona"), a blog post, or
+            # a generic "contact us to rent" page can match too, and with no
+            # price/size/bedrooms filters.py's "missing data never rejects"
+            # policy would wrongly let them through as if they were real
+            # flats. Only a page with a price AND a size or bedroom count is
+            # trusted as an actual listing.
+            if price is None or (size_m2 is None and bedrooms is None):
+                continue
             listings.append({
                 "source": f"tier2:{agency['slug']}",
                 "id": url,
                 "url": url,
                 "title": _title(soup),
-                "price": heuristics.parse_price(text),
-                "size_m2": heuristics.parse_size_m2(text),
-                "bedrooms": heuristics.parse_bedrooms(text),
+                "price": price,
+                "size_m2": size_m2,
+                "bedrooms": bedrooms,
                 "neighbourhood_text": text,
                 "zone_slug": None,
                 "city": None,
