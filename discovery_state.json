@@ -10,6 +10,16 @@
       "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/products/'), too generic to trust",
       "status": "rejected"
     },
+    "apartmentbarcelona.com": {
+      "checked_at": "2026-12-10T23:43:17.438226+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "api.cat": {
+      "checked_at": "2026-12-10T23:44:37.694547+00:00",
+      "reason": "generic: listing links only share a shallow path (''), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "atbarcelona.es": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: 20 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
@@ -18,6 +28,11 @@
     "atemporalbarcelona.es": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/en/'), too generic to trust (this is the one that sent 40 false alerts)",
+      "status": "rejected"
+    },
+    "atenmo.es": {
+      "checked_at": "2026-12-10T23:44:43.342053+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "bcn-advisors.com": {
@@ -30,10 +45,25 @@
       "checked_at": "2026-12-09T20:44:48.735111+00:00",
       "status": "added"
     },
+    "bunikhome.com": {
+      "checked_at": "2026-12-10T23:43:10.204657+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "ca.yaencontre.com": {
       "checked_at": "2026-12-09T21:06:50.124990+00:00",
       "reason": "robots.txt disallows this page",
       "status": "rejected"
+    },
+    "carolinamarti.es": {
+      "agency_slug": "carolinamarti-es",
+      "checked_at": "2026-12-10T23:42:19.802037+00:00",
+      "status": "added"
+    },
+    "casas.waa2.es": {
+      "agency_slug": "piso-en-carrer-del-clot-en-alquiler",
+      "checked_at": "2026-12-10T23:42:52.334811+00:00",
+      "status": "added"
     },
     "caterina.house": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
@@ -43,6 +73,11 @@
     "coldwellbanker.es": {
       "checked_at": "2026-12-09T21:06:48.107669+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "destinocasa.es": {
+      "checked_at": "2026-12-10T23:42:34.397044+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "diagonal111.com": {
@@ -85,6 +120,11 @@
       "reason": "generic: could not fetch page (503 Server Error: Service Unavailable for url: https://www.finquesbou.es/alquiler-en-el-eixample/); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "finqueselpallars.com": {
+      "checked_at": "2026-12-10T23:43:42.705693+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://finqueselpallars.com/ca/tag/inmuebles-les-corts-barcelona-ca/); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "finquesmarba.com": {
       "checked_at": "2026-12-09T20:44:34.946458+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
@@ -95,9 +135,19 @@
       "reason": "sitemap found but only 0 rental-looking URL(s) (commercial/industrial only; fixed in discovery_probe.py after this agency was wrongly added)",
       "status": "rejected"
     },
+    "gilamargos.com": {
+      "checked_at": "2026-12-10T23:43:56.850833+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "gralen.es": {
       "checked_at": "2026-12-09T21:24:51.059505+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "habitania.com": {
+      "checked_at": "2026-12-10T23:42:01.423092+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "immobarcelo.es": {
@@ -130,9 +180,29 @@
       "reason": "robots.txt disallows this page",
       "status": "rejected"
     },
+    "noramarti.com": {
+      "checked_at": "2026-12-10T23:44:20.627157+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "novapuerta.com": {
       "checked_at": "2026-12-10T20:56:35.933996+00:00",
       "reason": "all listings found are in Sevilla, not Barcelona -- not relevant to this project",
+      "status": "rejected"
+    },
+    "oirealestate.net": {
+      "checked_at": "2026-12-10T23:42:25.838118+00:00",
+      "reason": "generic: only 1 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "paginasamarillas.es": {
+      "checked_at": "2026-12-10T23:42:08.305057+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "ppartnersgroup.com": {
+      "checked_at": "2026-12-10T23:43:04.171905+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 644 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "puntohabitat.es": {
@@ -140,15 +210,40 @@
       "reason": "re-validated after discovery_probe.py content-check fix: sitemap found but only 0 rental-looking URL(s)",
       "status": "rejected"
     },
+    "realadvisor.es": {
+      "checked_at": "2026-12-10T23:42:48.874629+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 48 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "reddit.com": {
       "checked_at": "2026-12-09T20:44:01.081268+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "remax.es": {
+      "checked_at": "2026-12-10T23:43:38.178440+00:00",
+      "reason": "generic: listing links only share a shallow path ('/buscador-de-inmuebles/'), too generic to trust; sitemap: 3 URL(s) mentioned rental keywords, but only 0/3 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "rentola.com": {
+      "checked_at": "2026-12-10T23:44:25.086033+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "rentola.es": {
+      "checked_at": "2026-12-10T23:44:31.400212+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "rightplace.es": {
       "agency_slug": "rightplace-es",
       "checked_at": "2026-12-09T20:43:38.128201+00:00",
       "status": "added"
+    },
+    "savyarealestate.com": {
+      "checked_at": "2026-12-10T23:44:48.755025+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
     },
     "shbarcelona.com": {
       "checked_at": "2026-12-09T20:43:26.783827+00:00",
@@ -163,6 +258,11 @@
     "theblueground.com": {
       "checked_at": "2026-12-09T20:44:03.111851+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "viscasillas.com": {
+      "checked_at": "2026-12-10T23:44:01.661033+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "wolorent.com": {
@@ -181,5 +281,5 @@
       "status": "rejected"
     }
   },
-  "query_index": 24
+  "query_index": 48
 }

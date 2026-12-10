@@ -22,5 +22,21 @@
     "url_pattern": "alquiler",
     "crawl_delay_seconds": 2,
     "slug": "agenciabcn-com"
+  },
+  {
+    "name": "Carolinamarti.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.carolinamarti.es/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "carolinamarti-es"
+  },
+  {
+    "name": "Piso en carrer del clot en alquiler",
+    "scraper_type": "generic",
+    "list_url": "https://casas.waa2.es/alquiler/piso-en-carrer-del-clot-el",
+    "href_pattern": "/detail/alquiler/",
+    "crawl_delay_seconds": 2,
+    "slug": "piso-en-carrer-del-clot-en-alquiler"
   }
 ]
