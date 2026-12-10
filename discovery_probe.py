@@ -29,6 +29,19 @@ MAX_NESTED_SITEMAPS = 6
 # the same trap we found testing Tier 2: a sitemap can be full of properties
 # with zero current rentals.
 RENTAL_KEYWORDS = ["alquiler", "lloguer", "-rent-", "/rent/"]
+# "alquiler" alone doesn't mean residential -- a sitemap full of
+# "oficina-en-alquiler"/"nave-en-alquiler" passed the first version of this
+# probe and added an agency (Forcadell) that turned out to be 100% commercial.
+NON_RESIDENTIAL_KEYWORDS = [
+    "oficina", "office", "local-comercial", "nave", "warehouse",
+    "trastero", "storage", "garaje", "parking", "aparcamiento",
+]
+# Yoast/WordPress's generic content sitemaps, as opposed to the actual
+# property/listing one -- a blog post with "alquiler" in its slug (e.g. a
+# "rental guide" article) shouldn't count as a rental listing either.
+NON_PROPERTY_SITEMAP_PATTERNS = [
+    "post-sitemap", "page-sitemap", "category-sitemap", "tag-sitemap", "author-sitemap",
+]
 REQUEST_TIMEOUT = 15
 
 
@@ -43,14 +56,17 @@ def _get(url):
 
 
 def robots_allows(url):
+    # Not using RobotFileParser.read() here: it has no timeout of its own, so
+    # one slow/unresponsive site could hang the whole run well past our
+    # REQUEST_TIMEOUT (this is what made the first real run take 44 minutes).
     parsed = urlparse(url)
     robots_url = f"{parsed.scheme}://{parsed.netloc}/robots.txt"
     parser = urllib.robotparser.RobotFileParser()
     try:
-        parser.set_url(robots_url)
-        parser.read()
+        text = _get(robots_url)
     except Exception:  # noqa: BLE001 - no robots.txt or unreadable: default to allowed
         return True
+    parser.parse(text.splitlines())
     return parser.can_fetch(config.USER_AGENT, url)
 
 
@@ -120,7 +136,11 @@ def probe_sitemap(url):
 
     all_urls = []
     if root_el.tag.endswith("sitemapindex"):
-        nested = locs(xml_text)[:MAX_NESTED_SITEMAPS]
+        nested_all = locs(xml_text)
+        # Prioritize sitemaps that aren't obviously blog/page/category content,
+        # so a property sitemap isn't crowded out of the cap by generic ones.
+        likely_property = [u for u in nested_all if not any(p in u.lower() for p in NON_PROPERTY_SITEMAP_PATTERNS)]
+        nested = (likely_property or nested_all)[:MAX_NESTED_SITEMAPS]
         for nested_url in nested:
             time.sleep(0.5)
             try:
@@ -130,9 +150,14 @@ def probe_sitemap(url):
     else:
         all_urls = locs(xml_text)
 
+    residential_urls = [
+        u for u in all_urls
+        if not any(bad in u.lower() for bad in NON_RESIDENTIAL_KEYWORDS)
+    ]
+
     keyword_hits = {}
     for keyword in RENTAL_KEYWORDS:
-        matches = [u for u in all_urls if keyword in u.lower()]
+        matches = [u for u in residential_urls if keyword in u.lower()]
         if matches:
             keyword_hits[keyword] = matches
 

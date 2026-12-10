@@ -27,6 +27,10 @@ from discovery_queries import QUERY_POOL
 STATE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "discovery_state.json")
 QUERIES_PER_RUN = 24
 PROBE_PAUSE_SECONDS = 2
+# Bounds worst-case runtime: the first real run probed every new domain found
+# with no cap and took 44 minutes. Candidates beyond this per run just aren't
+# marked known yet, so they're fair game again whenever they resurface.
+MAX_CANDIDATES_PER_RUN = 20
 SOURCE = "discovery"
 
 
@@ -93,13 +97,14 @@ def run(silent=False):
     candidates = gather_candidates(queries)
 
     blocked = blocked_or_own_domains()
-    added, discarded = [], []
-    for domain, url in candidates:
-        if not domain or domain in blocked:
-            continue
-        if domain in registry_domains or domain in state["known_domains"]:
-            continue
+    new_candidates = [
+        (domain, url) for domain, url in candidates
+        if domain and domain not in blocked
+        and domain not in registry_domains and domain not in state["known_domains"]
+    ][:MAX_CANDIDATES_PER_RUN]
 
+    added, discarded = [], []
+    for domain, url in new_candidates:
         time.sleep(PROBE_PAUSE_SECONDS)
         try:
             result, reason = discovery_probe.probe(url)
