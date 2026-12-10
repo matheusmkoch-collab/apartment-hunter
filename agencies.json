@@ -64,14 +64,6 @@
     "slug": "fincasalmendros-com"
   },
   {
-    "name": "Forcadell.Com",
-    "scraper_type": "sitemap",
-    "sitemap_url": "https://forcadell.com/sitemap_index.xml",
-    "url_pattern": "alquiler",
-    "crawl_delay_seconds": 2,
-    "slug": "forcadell-com"
-  },
-  {
     "name": "Pisos en alquiler en Gracia, Barcelona",
     "scraper_type": "generic",
     "list_url": "https://www.equinoxuh.com/es/alquiler/pisos/cataluna/barcelona/gracia",

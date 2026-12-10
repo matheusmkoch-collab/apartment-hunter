@@ -91,9 +91,9 @@
       "status": "rejected"
     },
     "forcadell.com": {
-      "agency_slug": "forcadell-com",
-      "checked_at": "2026-12-09T21:03:31.459920+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:09:36.060115+00:00",
+      "reason": "sitemap found but only 0 rental-looking URL(s) (commercial/industrial only; fixed in discovery_probe.py after this agency was wrongly added)",
+      "status": "rejected"
     },
     "gralen.es": {
       "checked_at": "2026-12-09T21:24:51.059505+00:00",
