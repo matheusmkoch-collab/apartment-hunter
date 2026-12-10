@@ -1,1 +1,308 @@
-{}
+{
+  "https://agenciabcn.com/nuevas-normas-de-alquileres-vacacionales-en-barcelona-como-me-afecta-la-nueva-ley/": {
+    "checked_at": "2026-12-10T08:55:19.653310+00:00"
+  },
+  "https://agenciabcn.com/propiedad/alquiler-de-piso-en-galileu/": {
+    "checked_at": "2026-12-10T08:55:25.101642+00:00"
+  },
+  "https://agenciabcn.com/propiedad/alquiler-temporal-gracia-amueblado-3-habitaciones-1-bano-exterior-ambos-lados-ascensor/": {
+    "checked_at": "2026-12-10T08:55:30.587334+00:00"
+  },
+  "https://agenciabcn.com/propiedad/bonito-piso-reformado-en-alquiler-temporal-3-habitaciones-balcon-10-m2/": {
+    "checked_at": "2026-12-10T08:55:27.825542+00:00"
+  },
+  "https://agenciabcn.com/propiedad/piso-en-gracia-reformado-2-habitaciones-2-banos-alquiler-temporal/": {
+    "checked_at": "2026-12-10T08:55:22.385486+00:00"
+  },
+  "https://bcnliving.es/alquiler-b-smart-kit-digital/": {
+    "checked_at": "2026-12-10T08:52:13.059645+00:00"
+  },
+  "https://bcnliving.es/alquiler-b-smart/": {
+    "checked_at": "2026-12-10T08:52:15.577258+00:00"
+  },
+  "https://bcnliving.es/estado/alquiler/": {
+    "checked_at": "2026-12-10T08:52:23.232819+00:00"
+  },
+  "https://bcnliving.es/propiedad/alquiler-de-duplex-en-paseo-de-sant-gervasi-63/": {
+    "checked_at": "2026-12-10T08:52:18.139314+00:00"
+  },
+  "https://bcnliving.es/propiedad/piso-de-alquiler-de-2-habitaciones-con-balcon-junto-al-turo-park/": {
+    "checked_at": "2026-12-10T08:52:20.678274+00:00"
+  },
+  "https://caterina.house/es/blog/alquiler-mensual-la-guia-definitiva-para-una-vivienda-flexible": {
+    "checked_at": "2026-12-10T08:55:05.146437+00:00"
+  },
+  "https://caterina.house/es/blog/alquiler-temporal-madrid-que-tener-en-cuenta": {
+    "checked_at": "2026-12-10T08:55:10.963167+00:00"
+  },
+  "https://caterina.house/es/blog/alquiler-temporal-vs-alquiler-tradicional-madrid": {
+    "checked_at": "2026-12-10T08:55:14.061411+00:00"
+  },
+  "https://caterina.house/es/blog/cual-es-el-precio-promedio-del-alquiler-en-barcelona": {
+    "checked_at": "2026-12-10T08:55:08.121498+00:00"
+  },
+  "https://caterina.house/es/blog/haciendo-la-mudanza-la-lista-de-comprobacion-definitiva-para-el-alquiler-de-apartamentos-con-servicios": {
+    "checked_at": "2026-12-10T08:55:02.353397+00:00"
+  },
+  "https://forcadell.com/alquiler-por-habitaciones-5-puntos-clave-del-contrato/": {
+    "checked_at": "2026-12-10T08:54:06.134245+00:00"
+  },
+  "https://forcadell.com/coliving-una-nueva-perspectiva-del-alquiler-para-los-propietarios/": {
+    "checked_at": "2026-12-10T08:54:24.208817+00:00"
+  },
+  "https://forcadell.com/como-maximizar-la-rentabilidad-de-un-alquiler-turistico/": {
+    "checked_at": "2026-12-10T08:54:40.207803+00:00"
+  },
+  "https://forcadell.com/como-puedo-saber-el-precio-de-alquiler-de-una-vivienda/": {
+    "checked_at": "2026-12-10T08:54:18.457639+00:00"
+  },
+  "https://forcadell.com/comportamientos-divergentes-en-el-mercado-de-alquiler-y-compra-de-naves-industriales-en-el-primer-semestre-de-2024/": {
+    "checked_at": "2026-12-10T08:54:01.922551+00:00"
+  },
+  "https://forcadell.com/conoce-las-novedades-sobre-el-alquiler-temporal-y-de-habitaciones-en-cataluna/": {
+    "checked_at": "2026-12-10T08:54:13.927015+00:00"
+  },
+  "https://forcadell.com/consulta-los-140-municipios-que-limitaran-el-precio-del-alquiler/": {
+    "checked_at": "2026-12-10T08:54:10.169757+00:00"
+  },
+  "https://forcadell.com/diferencias-entre-el-contrato-de-alquiler-habitual-y-el-de-temporada/": {
+    "checked_at": "2026-12-10T08:53:57.184192+00:00"
+  },
+  "https://forcadell.com/forcadell-asesora-a-enti-ub-en-el-alquiler-del-edificio-link-en-el-22/": {
+    "checked_at": "2026-12-10T08:54:48.296975+00:00"
+  },
+  "https://forcadell.com/forcadell-asesora-a-excelentes-market-en-el-alquiler-de-una-plataforma-logistica-de-ultima-generacion-en-getafe/": {
+    "checked_at": "2026-12-10T08:54:32.128759+00:00"
+  },
+  "https://forcadell.com/forcadell-asesora-a-miin-cosmetics-en-el-alquiler-de-su-nueva-nave-logistica-en-la-zona-franca-de-barcelona/": {
+    "checked_at": "2026-12-10T08:54:44.222197+00:00"
+  },
+  "https://forcadell.com/forcadell-asesora-a-osapiens-en-el-alquiler-de-un-edificio-de-oficinas-de-2-313-m%c2%b2-en-madrid/": {
+    "checked_at": "2026-12-10T08:54:36.108775+00:00"
+  },
+  "https://forcadell.com/forcadell-colabora-con-higuests-aportandoles-su-conocimiento-inmobiliario-en-el-sector-del-alquiler-turistico/": {
+    "checked_at": "2026-12-10T08:54:52.802166+00:00"
+  },
+  "https://forcadell.com/forcadell-inicia-la-comercializacion-en-exclusiva-de-la-promocion-en-alquiler-torre-cosme-toda/": {
+    "checked_at": "2026-12-10T08:54:28.135722+00:00"
+  },
+  "https://forcadell.com/nrua-nuevo-escenario-legal-para-el-alquiler-de-corta-duracion/": {
+    "checked_at": "2026-12-10T08:54:56.816768+00:00"
+  },
+  "https://novapuerta.com/alquiler": {
+    "checked_at": "2026-12-10T08:56:49.275214+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=barcelona": {
+    "checked_at": "2026-12-10T08:57:22.583088+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=barcelona-provincia": {
+    "checked_at": "2026-12-10T08:57:20.024689+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=casco-antiguo": {
+    "checked_at": "2026-12-10T08:56:57.070057+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=chamberi": {
+    "checked_at": "2026-12-10T08:57:14.943639+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=madrid": {
+    "checked_at": "2026-12-10T08:57:12.398056+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=madrid-provincia": {
+    "checked_at": "2026-12-10T08:57:09.844717+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=mairena-del-aljarafe": {
+    "checked_at": "2026-12-10T08:57:07.322498+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=nervion": {
+    "checked_at": "2026-12-10T08:57:02.202339+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=pozuelo-de-alarcon": {
+    "checked_at": "2026-12-10T08:57:17.470770+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=san-pablo-santa-justa": {
+    "checked_at": "2026-12-10T08:57:04.743150+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=sant-marti": {
+    "checked_at": "2026-12-10T08:57:25.178934+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=sevilla": {
+    "checked_at": "2026-12-10T08:56:54.474960+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=sevilla-provincia": {
+    "checked_at": "2026-12-10T08:56:51.868212+00:00"
+  },
+  "https://novapuerta.com/alquiler?zone=triana": {
+    "checked_at": "2026-12-10T08:56:59.668452+00:00"
+  },
+  "https://puntohabitat.es/alquiler-no-declarado-hacienda/": {
+    "checked_at": "2026-12-10T08:51:38.015207+00:00"
+  },
+  "https://puntohabitat.es/como-actualizar-la-renta-del-alquiler/": {
+    "checked_at": "2026-12-10T08:51:40.703372+00:00"
+  },
+  "https://puntohabitat.es/cuanto-cuesta-gestion-alquiler-barcelona/": {
+    "checked_at": "2026-12-10T08:51:55.627705+00:00"
+  },
+  "https://puntohabitat.es/decreto-ley-alquiler-2026-barcelona/": {
+    "checked_at": "2026-12-10T08:51:50.166187+00:00"
+  },
+  "https://puntohabitat.es/decreto-ley-alquiler-2026-derogado-propietarios/": {
+    "checked_at": "2026-12-10T08:51:52.885375+00:00"
+  },
+  "https://puntohabitat.es/decreto-ley-alquiler-octubre-2026/": {
+    "checked_at": "2026-12-10T08:51:29.620564+00:00"
+  },
+  "https://puntohabitat.es/deducciones-alquiler-irpf-propietarios/": {
+    "checked_at": "2026-12-10T08:51:26.964610+00:00"
+  },
+  "https://puntohabitat.es/formulario-valoracion-alquiler-gracias/": {
+    "checked_at": "2026-12-10T08:52:05.929926+00:00"
+  },
+  "https://puntohabitat.es/ipc-irav-alquiler/": {
+    "checked_at": "2026-12-10T08:51:32.273897+00:00"
+  },
+  "https://puntohabitat.es/ley-alquiler-temporal/": {
+    "checked_at": "2026-12-10T08:51:43.366000+00:00"
+  },
+  "https://puntohabitat.es/nuevos-decretos-vivienda-alquiler-2026/": {
+    "checked_at": "2026-12-10T08:51:35.316334+00:00"
+  },
+  "https://puntohabitat.es/propiedad-alquiler/": {
+    "checked_at": "2026-12-10T08:52:03.253813+00:00"
+  },
+  "https://puntohabitat.es/registro-estatal-de-alquileres-temporales/": {
+    "checked_at": "2026-12-10T08:51:18.878785+00:00"
+  },
+  "https://puntohabitat.es/registro-unico-alquiler-de-temporada/": {
+    "checked_at": "2026-12-10T08:51:24.296167+00:00"
+  },
+  "https://puntohabitat.es/regulacion-alquiler-temporal-barcelona/": {
+    "checked_at": "2026-12-10T08:51:21.611235+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona": {
+    "checked_at": "2026-12-10T08:57:48.901742+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/ciutat-vella": {
+    "checked_at": "2026-12-10T08:57:51.975216+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/ciutat-vella/born": {
+    "checked_at": "2026-12-10T08:57:54.610958+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/les-corts": {
+    "checked_at": "2026-12-10T08:57:57.121865+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/les-corts/pedralbes": {
+    "checked_at": "2026-12-10T08:58:00.101080+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/sarria-sant-gervasi": {
+    "checked_at": "2026-12-10T08:58:03.098575+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-aticos/barcelona/sarria-sant-gervasi/tres-torres": {
+    "checked_at": "2026-12-10T08:58:06.154038+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-casas/barcelona": {
+    "checked_at": "2026-12-10T08:58:09.239834+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-casas/barcelona/sarria-sant-gervasi": {
+    "checked_at": "2026-12-10T08:58:12.233172+00:00"
+  },
+  "https://www.bcn-advisors.com/alquiler-casas/barcelona/sarria-sant-gervasi/vallvidrera": {
+    "checked_at": "2026-12-10T08:58:15.264713+00:00"
+  },
+  "https://www.bcn-advisors.com/cataluna-proyecta-nuevas-leyes-alquiler-estudiamos-podrian-afectar-los-propietarios-los-arrendatarios": {
+    "checked_at": "2026-12-10T08:57:40.015507+00:00"
+  },
+  "https://www.bcn-advisors.com/inversiones-en-alquiler-en-barcelona": {
+    "checked_at": "2026-12-10T08:57:45.798653+00:00"
+  },
+  "https://www.bcn-advisors.com/la-nueva-ley-alquiler-espana": {
+    "checked_at": "2026-12-10T08:57:42.914315+00:00"
+  },
+  "https://www.bcn-advisors.com/mercado-alquileres-barcelona-2018": {
+    "checked_at": "2026-12-10T08:57:34.195389+00:00"
+  },
+  "https://www.bcn-advisors.com/nuevas-restricciones-los-alquileres-barcelona": {
+    "checked_at": "2026-12-10T08:57:37.099272+00:00"
+  },
+  "https://www.diagonal111.com/alquiler.php": {
+    "checked_at": "2026-12-10T08:58:20.196991+00:00"
+  },
+  "https://www.diagonal111.com/noticia/aclaraciones-sobre-contratos-de-alquiler/59/": {
+    "checked_at": "2026-12-10T08:58:26.212333+00:00"
+  },
+  "https://www.diagonal111.com/noticia/estamos-ante-una-burbuja-de-alquiler-de-vivienda/4960/": {
+    "checked_at": "2026-12-10T08:58:23.214809+00:00"
+  },
+  "https://www.fincasalmendros.com/alquiler-inmuebles-barcelona/": {
+    "checked_at": "2026-12-10T08:53:33.348246+00:00"
+  },
+  "https://www.fincasalmendros.com/alquiler-temporal-cataluna-nueva-regulacion-propietarios/": {
+    "checked_at": "2026-12-10T08:52:50.818624+00:00"
+  },
+  "https://www.fincasalmendros.com/alquiler-venta-via-augusta-barcelona/": {
+    "checked_at": "2026-12-10T08:53:25.885115+00:00"
+  },
+  "https://www.fincasalmendros.com/comisiones-compra-venta-alquiler-viviendas/": {
+    "checked_at": "2026-12-10T08:52:39.730667+00:00"
+  },
+  "https://www.fincasalmendros.com/errores-gestion-de-alquileres-barcelona/": {
+    "checked_at": "2026-12-10T08:52:56.152851+00:00"
+  },
+  "https://www.fincasalmendros.com/gestion-alquileres-bonanova-barcelona/": {
+    "checked_at": "2026-12-10T08:52:45.172636+00:00"
+  },
+  "https://www.fincasalmendros.com/gestion-alquileres-inmobiliaria/": {
+    "checked_at": "2026-12-10T08:53:35.594280+00:00"
+  },
+  "https://www.fincasalmendros.com/gestion-alquileres-turo-park-barcelona/": {
+    "checked_at": "2026-12-10T08:53:01.198715+00:00"
+  },
+  "https://www.fincasalmendros.com/inquilino-no-paga-alquiler/": {
+    "checked_at": "2026-12-10T08:53:20.805314+00:00"
+  },
+  "https://www.fincasalmendros.com/plazo-minimo-alquiler-vivienda/": {
+    "checked_at": "2026-12-10T08:53:31.237737+00:00"
+  },
+  "https://www.fincasalmendros.com/renovacion-contratos-alquiler/": {
+    "checked_at": "2026-12-10T08:53:10.672969+00:00"
+  },
+  "https://www.fincasalmendros.com/riesgos-alquiler-turistico/": {
+    "checked_at": "2026-12-10T08:53:15.844318+00:00"
+  },
+  "https://www.fincasalmendros.com/si-no-he-cobrado-el-importe-del-alquiler-debo-declarar-el-iva/": {
+    "checked_at": "2026-12-10T08:53:06.032688+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/gestion-alquileres": {
+    "checked_at": "2026-12-10T08:56:18.034695+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/guia-definitiva-ley-11-2025-alquiler-temporal-habitaciones-en-cataluna": {
+    "checked_at": "2026-12-10T08:56:05.314617+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/guia-definitiva-ley-11-2025-alquiler-temporal-habitaciones-en-cataluna/attachment/ley-11-2025-alquiler-temporada-habitaciones-gran-tenedor": {
+    "checked_at": "2026-12-10T08:56:33.283179+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/guia-practica-del-nuevo-indice-de-precios-de-alquiler-como-me-afecta-el-limite": {
+    "checked_at": "2026-12-10T08:56:11.748384+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/guia-practica-del-nuevo-indice-de-precios-de-alquiler-como-me-afecta-el-limite/attachment/mapa-140-minicipios-indice-alquiler": {
+    "checked_at": "2026-12-10T08:56:46.162480+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/guia-practica-del-nuevo-indice-de-precios-de-alquiler-como-me-afecta-el-limite/attachment/nuevo-limite-indice-precios-alquiler": {
+    "checked_at": "2026-12-10T08:56:40.004314+00:00"
+  },
+  "https://www.immobiliariasantmarti.com/pisos-en-alquiler-en-sant-marti-y-barcelona": {
+    "checked_at": "2026-12-10T08:56:27.164250+00:00"
+  },
+  "https://www.rightplace.es/alquiler": {
+    "checked_at": "2026-12-10T08:50:31.508780+00:00"
+  },
+  "https://www.rightplace.es/alquiler-pisos-meses": {
+    "checked_at": "2026-12-10T08:50:29.040424+00:00"
+  },
+  "https://www.rightplace.es/ciudades/alquiler-pisos-barcelona": {
+    "checked_at": "2026-12-10T08:50:34.134051+00:00"
+  },
+  "https://www.rightplace.es/ciudades/alquiler-pisos-madrid": {
+    "checked_at": "2026-12-10T08:50:36.749385+00:00"
+  }
+}
