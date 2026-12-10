@@ -61,9 +61,9 @@
       "status": "rejected"
     },
     "english.habitaclia.com": {
-      "agency_slug": "80-flats-for-rent-in-el-poblenou",
-      "checked_at": "2026-12-09T21:25:55.675333+00:00",
-      "status": "added"
+      "checked_at": "2026-12-10T20:20:07.348821+00:00",
+      "reason": "big portal mixing private-owner and agency listings, explicitly blocked (config.BLOCKED_DOMAINS); slipped through on the first run because the blocklist check did not match subdomains, fixed in main_discovery.py",
+      "status": "rejected"
     },
     "equinoxuh.com": {
       "agency_slug": "pisos-en-alquiler-en-gracia-barcelona",

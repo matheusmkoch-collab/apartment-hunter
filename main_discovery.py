@@ -99,7 +99,7 @@ def run(silent=False):
     blocked = blocked_or_own_domains()
     new_candidates = [
         (domain, url) for domain, url in candidates
-        if domain and domain not in blocked
+        if domain and not is_blocked(domain, blocked)
         and domain not in registry_domains and domain not in state["known_domains"]
     ][:MAX_CANDIDATES_PER_RUN]
 
@@ -145,6 +145,15 @@ def run(silent=False):
 
 def blocked_or_own_domains():
     return set(config.BLOCKED_DOMAINS) | set(config.OWN_DOMAINS)
+
+
+def is_blocked(domain, blocked):
+    """Exact match or subdomain of a blocked domain -- "english.habitaclia.com"
+    must be caught by a blocklist entry of "habitaclia.com" too. This is how
+    Habitaclia (a big portal, explicitly blocked) got into the registry
+    anyway on the first real run.
+    """
+    return any(domain == b or domain.endswith("." + b) for b in blocked)
 
 
 def _format_summary(added, discarded, max_lines=8):

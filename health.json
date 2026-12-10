@@ -1,13 +1,4 @@
 {
-  "80-flats-for-rent-in-el-poblenou": {
-    "alerted_error": false,
-    "alerted_zero": false,
-    "error_since": null,
-    "ever_had_results": true,
-    "last_result_count": 29,
-    "last_success": "2026-12-10T08:58:26.926201+00:00",
-    "zero_since": null
-  },
   "agenciabcn-com": {
     "alerted_error": false,
     "alerted_zero": false,

@@ -118,13 +118,5 @@
     "url_pattern": "alquiler",
     "crawl_delay_seconds": 2,
     "slug": "diagonal111-com"
-  },
-  {
-    "name": "80 flats for rent in El Poblenou",
-    "scraper_type": "generic",
-    "list_url": "https://english.habitaclia.com/rent/flats/barcelona-province/barcelona-capital/sant-marti/el-poblenou/s",
-    "href_pattern": "/rental/",
-    "crawl_delay_seconds": 2,
-    "slug": "80-flats-for-rent-in-el-poblenou"
   }
 ]
