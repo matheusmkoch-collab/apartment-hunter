@@ -22,8 +22,17 @@ import config
 from sources import heuristics
 
 MIN_GENERIC_CARDS = 3
+MIN_PREFIX_DEPTH = 2  # non-empty path segments, e.g. "/en/barcelona/" = 2
+# A pattern that matches far more links than the sample we actually verified
+# is probably matching the whole site (nav, category pages), not just
+# listings -- this is exactly how "monthly-rentals-in-barcelona" got added
+# with an "/en/" pattern that matched 40 category/landing pages, zero of
+# which were real listings, and all 40 got alerted on.
+MAX_PATTERN_FANOUT = 3
 MIN_SITEMAP_MATCHES = 2
 MAX_NESTED_SITEMAPS = 6
+SITEMAP_SAMPLE_SIZE = 5
+MIN_VALIDATED_SITEMAP_LISTINGS = 2
 # Deliberately specific to RENTAL, not just "is a property listing" (which
 # "propiedad"/"property"/"inmueble" would also match on a sale listing) --
 # the same trap we found testing Tier 2: a sitemap can be full of properties
@@ -75,29 +84,61 @@ def _common_prefix(paths):
     return prefix[: prefix.rfind("/") + 1] if "/" in prefix else ""
 
 
-def probe_generic(url):
+def _page_text_for_content_check(soup):
+    main = soup.find("main") or soup.find("article") or soup.body or soup
+    return main.get_text(" ", strip=True)
+
+
+def _looks_like_a_listing(url):
     try:
         soup = BeautifulSoup(_get(url), "html.parser")
+    except Exception:  # noqa: BLE001
+        return False
+    text = _page_text_for_content_check(soup)
+    if heuristics.parse_price(text) is None:
+        return False
+    return heuristics.parse_size_m2(text) is not None or heuristics.parse_bedrooms(text) is not None
+
+
+def probe_generic(url):
+    try:
+        html = _get(url)
     except Exception as exc:  # noqa: BLE001
         return None, f"could not fetch page ({exc})"
+    soup = BeautifulSoup(html, "html.parser")
+    page_domain = urlparse(url).netloc
 
-    qualifying_hrefs = []
+    qualifying_hrefs = set()
+    all_hrefs = set()
     for anchor in soup.select("a[href]"):
+        href = urljoin(url, anchor["href"])
+        if urlparse(href).netloc != page_domain:
+            continue
+        all_hrefs.add(href)
         card_text = heuristics.find_card_text(anchor)
-        price = heuristics.parse_price(card_text)
-        if price is None:
+        if heuristics.parse_price(card_text) is None:
             continue
         if heuristics.parse_size_m2(card_text) is None and heuristics.parse_bedrooms(card_text) is None:
             continue
-        qualifying_hrefs.append(urljoin(url, anchor["href"]))
+        qualifying_hrefs.add(href)
 
     if len(qualifying_hrefs) < MIN_GENERIC_CARDS:
         return None, f"only {len(qualifying_hrefs)} plausible listing card(s) found"
 
     paths = [urlparse(h).path for h in qualifying_hrefs]
     prefix = _common_prefix(paths)
-    if len(prefix) < 2:
-        return None, "listing links share no common path to build a pattern from"
+    depth = len([s for s in prefix.split("/") if s])
+    if depth < MIN_PREFIX_DEPTH:
+        return None, f"listing links only share a shallow path ({prefix!r}), too generic to trust"
+
+    pattern = re.escape(prefix)
+    total_matching = sum(1 for h in all_hrefs if re.search(pattern, urlparse(h).path))
+    if total_matching > len(qualifying_hrefs) * MAX_PATTERN_FANOUT:
+        return None, (
+            f"href_pattern {prefix!r} matches {total_matching} links on the page but only "
+            f"{len(qualifying_hrefs)} looked like real listings -- too broad to trust "
+            f"(this is how a site's whole /en/ section got added as '40 listings' once)"
+        )
 
     name = None
     if soup.title and soup.title.string:
@@ -106,7 +147,7 @@ def probe_generic(url):
     return {
         "scraper_type": "generic",
         "list_url": url,
-        "href_pattern": re.escape(prefix),
+        "href_pattern": pattern,
         "name": name,
     }, None
 
@@ -161,9 +202,26 @@ def probe_sitemap(url):
         if matches:
             keyword_hits[keyword] = matches
 
-    total_matched = len({u for matches in keyword_hits.values() for u in matches})
-    if total_matched < MIN_SITEMAP_MATCHES:
-        return None, f"sitemap found but only {total_matched} rental-looking URL(s)"
+    total_matched_urls = sorted({u for matches in keyword_hits.values() for u in matches})
+    if len(total_matched_urls) < MIN_SITEMAP_MATCHES:
+        return None, f"sitemap found but only {len(total_matched_urls)} rental-looking URL(s)"
+
+    # URL keywords alone aren't enough -- a service page ("gestion-de-
+    # alquileres"), a category/landing page, or a blog post can all contain
+    # "alquiler" without being an individual listing. Fetch a sample and
+    # check it actually looks like one (has a price and a size/bedroom count).
+    sample = total_matched_urls[:SITEMAP_SAMPLE_SIZE]
+    validated = 0
+    for sample_url in sample:
+        time.sleep(0.5)
+        if _looks_like_a_listing(sample_url):
+            validated += 1
+    if validated < MIN_VALIDATED_SITEMAP_LISTINGS:
+        return None, (
+            f"{len(total_matched_urls)} URL(s) mentioned rental keywords, but only {validated}/"
+            f"{len(sample)} sampled pages actually looked like a listing (price + size/bedrooms) -- "
+            f"likely service/category/blog pages, not individual listings"
+        )
 
     best_keyword = max(keyword_hits, key=lambda k: len(keyword_hits[k]))
     return {
