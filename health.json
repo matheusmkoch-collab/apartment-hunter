@@ -13,8 +13,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 63,
-    "last_success": "2026-12-10T08:31:21.275727+00:00",
+    "last_result_count": 62,
+    "last_success": "2026-12-10T22:03:36.186237+00:00",
     "zero_since": null
   },
   "bcnliving-es": {
@@ -50,7 +50,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 5,
-    "last_success": "2026-12-10T08:31:08.062185+00:00",
+    "last_success": "2026-12-10T22:03:22.907700+00:00",
     "zero_since": null
   }
 }
