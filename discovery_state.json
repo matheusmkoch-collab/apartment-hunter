@@ -35,6 +35,21 @@
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "barcelona.infoisinfo.es": {
+      "checked_at": "2026-12-12T00:07:11.135279+00:00",
+      "reason": "generic: could not fetch page (HTTPSConnectionPool(host='barcelona.infoisinfo.es', port=443): Max retries exceeded with url: /busqueda/inmobiliaria/b/eixample (Caused by NameResolutionError(\"HTTPSConnection(host='barcelona.infoisinfo.es', port=443): Failed to resolve 'barcelona.infoisinfo.es' ([Errno -2] Name or service not known)\"))); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "barcelona21.tecnocasa.es": {
+      "checked_at": "2026-12-12T00:05:31.405223+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "barnaquatre.com": {
+      "checked_at": "2026-12-12T00:03:40.198812+00:00",
+      "reason": "generic: listing links only share a shallow path ('/en/'), too generic to trust; sitemap: 2 URL(s) mentioned rental keywords, but only 1/2 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "bcn-advisors.com": {
       "checked_at": "2026-12-10T20:56:35.933996+00:00",
       "reason": "identical templated values (500000, 40m2) repeated across every neighbourhood page -- marketing placeholder content, not real individual listings",
@@ -60,9 +75,19 @@
       "checked_at": "2026-12-10T23:42:19.802037+00:00",
       "status": "added"
     },
+    "casamona.com": {
+      "checked_at": "2026-12-12T00:06:06.500296+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: 327 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "casas.waa2.es": {
       "agency_slug": "piso-en-carrer-del-clot-en-alquiler",
       "checked_at": "2026-12-10T23:42:52.334811+00:00",
+      "status": "added"
+    },
+    "cascanticbcn.com": {
+      "agency_slug": "cascanticbcn-com",
+      "checked_at": "2026-12-12T00:04:32.493820+00:00",
       "status": "added"
     },
     "caterina.house": {
@@ -90,6 +115,11 @@
       "reason": "generic: could not fetch page (HTTPSConnectionPool(host='doncasa.com', port=443): Max retries exceeded with url: /inmobiliaria-eixample-barcelona/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='doncasa.com', port=443) at 0x7914417d27b0>, 'Connection to doncasa.com timed out. (connect timeout=15)'))); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "donpiso.com": {
+      "checked_at": "2026-12-12T00:07:15.679111+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "engelvoelkers.com": {
       "checked_at": "2026-12-09T20:43:33.396988+00:00",
       "reason": "robots.txt disallows this page",
@@ -103,6 +133,11 @@
     "equinoxuh.com": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/es/'), too generic to trust",
+      "status": "rejected"
+    },
+    "fantasticfrank.com": {
+      "checked_at": "2026-12-12T00:04:53.541299+00:00",
+      "reason": "generic: could not fetch page (429 Client Error: Too Many Requests for url: https://www.fantasticfrank.com/es/barcelona/guide-el-born/); sitemap: 11 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "fincasalmendros.com": {
@@ -135,6 +170,11 @@
       "reason": "sitemap found but only 0 rental-looking URL(s) (commercial/industrial only; fixed in discovery_probe.py after this agency was wrongly added)",
       "status": "rejected"
     },
+    "funhome.app": {
+      "checked_at": "2026-12-12T00:06:31.233664+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://funhome.app/es-en/alquilar/barcelona/la-barceloneta-barcelona); sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "gilamargos.com": {
       "checked_at": "2026-12-10T23:43:56.850833+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
@@ -144,6 +184,11 @@
       "checked_at": "2026-12-09T21:24:51.059505+00:00",
       "reason": "robots.txt disallows this page",
       "status": "rejected"
+    },
+    "guinotprunera.com": {
+      "agency_slug": "inmuebles-en-alquiler-141-encontrados",
+      "checked_at": "2026-12-12T00:06:34.988500+00:00",
+      "status": "added"
     },
     "habitania.com": {
       "checked_at": "2026-12-10T23:42:01.423092+00:00",
@@ -160,6 +205,11 @@
       "reason": "re-validated after discovery_probe.py content-check fix: 51 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
       "status": "rejected"
     },
+    "immollar.com": {
+      "checked_at": "2026-12-12T00:07:07.754648+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "inmobiliaria.com": {
       "checked_at": "2026-12-09T21:03:33.662167+00:00",
       "reason": "robots.txt disallows this page",
@@ -170,14 +220,29 @@
       "reason": "generic: could not fetch page (HTTPSConnectionPool(host='www.inmogracia.com', port=443): Read timed out. (read timeout=15)); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "inversionesgrup.com": {
+      "agency_slug": "inversionesgrup-com",
+      "checked_at": "2026-12-12T00:04:05.493939+00:00",
+      "status": "added"
+    },
     "locabarcelona.com": {
       "checked_at": "2026-12-09T20:43:28.830521+00:00",
       "reason": "robots.txt disallows this page",
       "status": "rejected"
     },
+    "lucasfox.com": {
+      "checked_at": "2026-12-12T00:03:26.747481+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://www.lucasfox.com/property/spain/barcelona/bcn-city/barcelona-ciutat-vella/gotico.html); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "lucasfox.es": {
       "checked_at": "2026-12-09T21:25:28.990411+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "nolimitsbarceloneta.es": {
+      "checked_at": "2026-12-12T00:05:25.334006+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 2 URL(s) mentioned rental keywords, but only 1/2 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "noramarti.com": {
@@ -197,6 +262,11 @@
     },
     "paginasamarillas.es": {
       "checked_at": "2026-12-10T23:42:08.305057+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "pedroochoa.com": {
+      "checked_at": "2026-12-12T00:05:05.768754+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
@@ -245,9 +315,24 @@
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "seeki.eu": {
+      "checked_at": "2026-12-12T00:06:19.610223+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://seeki.eu/en/reino-de-espana/catalunya/barcelona/barcelones/barcelona/ciutat-vella/la-barceloneta/for-rent); sitemap: 12 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "shbarcelona.com": {
       "checked_at": "2026-12-09T20:43:26.783827+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "skyflats.es": {
+      "checked_at": "2026-12-12T00:05:18.706959+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 16 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "spain-sothebysrealty.com": {
+      "checked_at": "2026-12-12T00:05:02.132081+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 58 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "spain.estatenearme.com": {
@@ -259,6 +344,16 @@
       "checked_at": "2026-12-09T20:44:03.111851+00:00",
       "reason": "robots.txt disallows this page",
       "status": "rejected"
+    },
+    "ukio.com": {
+      "checked_at": "2026-12-12T00:04:14.355767+00:00",
+      "reason": "generic: could not fetch page (429 Client Error: Too Many Requests for url: https://ukio.com/furnished-apartments/barcelona/ciutat-vella/el-gotic); sitemap: 7 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "urbanegroup.es": {
+      "agency_slug": "urbanegroup-es",
+      "checked_at": "2026-12-12T00:04:42.535732+00:00",
+      "status": "added"
     },
     "viscasillas.com": {
       "checked_at": "2026-12-10T23:44:01.661033+00:00",
@@ -281,5 +376,5 @@
       "status": "rejected"
     }
   },
-  "query_index": 48
+  "query_index": 12
 }

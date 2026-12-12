@@ -38,5 +38,37 @@
     "href_pattern": "/detail/alquiler/",
     "crawl_delay_seconds": 2,
     "slug": "piso-en-carrer-del-clot-en-alquiler"
+  },
+  {
+    "name": "Inversionesgrup.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.inversionesgrup.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "inversionesgrup-com"
+  },
+  {
+    "name": "Cascanticbcn.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.cascanticbcn.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "cascanticbcn-com"
+  },
+  {
+    "name": "Urbanegroup.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.urbanegroup.es/sitemap.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "urbanegroup-es"
+  },
+  {
+    "name": "Inmuebles en alquiler (141 encontrados)",
+    "scraper_type": "generic",
+    "list_url": "https://www.guinotprunera.com/es/alquiler",
+    "href_pattern": "/es/alquiler/",
+    "crawl_delay_seconds": 2,
+    "slug": "inmuebles-en-alquiler-141-encontrados"
   }
 ]
