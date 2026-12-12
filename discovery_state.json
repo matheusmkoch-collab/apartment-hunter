@@ -95,6 +95,11 @@
       "reason": "re-validated after discovery_probe.py content-check fix: 8 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing",
       "status": "rejected"
     },
+    "cefersa.com": {
+      "checked_at": "2026-12-12T22:53:51.948172+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "coldwellbanker.es": {
       "checked_at": "2026-12-09T21:06:48.107669+00:00",
       "reason": "robots.txt disallows this page",
@@ -108,6 +113,11 @@
     "diagonal111.com": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: 4 URL(s) mentioned rental keywords, but only 0/4 sampled pages actually looked like a listing",
+      "status": "rejected"
+    },
+    "diariosigloxxi.com": {
+      "checked_at": "2026-12-12T22:53:39.233242+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://www.diariosigloxxi.com/texto-diario/mostrar/4371085/donde-alquilar-pisos-barcelona-casa-agency-clot); sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "doncasa.com": {
@@ -189,6 +199,11 @@
       "agency_slug": "inmuebles-en-alquiler-141-encontrados",
       "checked_at": "2026-12-12T00:06:34.988500+00:00",
       "status": "added"
+    },
+    "gumperapi.com": {
+      "checked_at": "2026-12-12T22:53:07.958229+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
     },
     "habitania.com": {
       "checked_at": "2026-12-10T23:42:01.423092+00:00",
@@ -305,6 +320,11 @@
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "rentumo.es": {
+      "checked_at": "2026-12-12T22:52:53.636965+00:00",
+      "reason": "generic: listing links only share a shallow path ('/en/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "rightplace.es": {
       "agency_slug": "rightplace-es",
       "checked_at": "2026-12-09T20:43:38.128201+00:00",
@@ -338,6 +358,11 @@
     "spain.estatenearme.com": {
       "checked_at": "2026-12-09T21:06:52.377611+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "tecnocasa.es": {
+      "checked_at": "2026-12-12T22:53:28.182128+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "theblueground.com": {
@@ -376,5 +401,5 @@
       "status": "rejected"
     }
   },
-  "query_index": 12
+  "query_index": 36
 }
