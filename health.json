@@ -4,9 +4,9 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 5,
-    "last_success": "2026-12-10T08:55:30.587359+00:00",
-    "zero_since": null
+    "last_result_count": 0,
+    "last_success": "2026-12-13T15:28:43.084207+00:00",
+    "zero_since": "2026-12-13T15:28:43.084207+00:00"
   },
   "aproperties": {
     "alerted_error": false,
@@ -22,9 +22,26 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 5,
-    "last_success": "2026-12-10T08:52:23.232848+00:00",
+    "last_result_count": 1,
+    "last_success": "2026-12-13T15:28:39.597053+00:00",
     "zero_since": null
+  },
+  "carolinamarti-es": {
+    "alerted_error": false,
+    "alerted_zero": false,
+    "error_since": null,
+    "ever_had_results": true,
+    "last_result_count": 15,
+    "last_success": "2026-12-13T15:29:26.521874+00:00",
+    "zero_since": null
+  },
+  "cascanticbcn-com": {
+    "alerted_error": false,
+    "error_since": null,
+    "ever_had_results": false,
+    "last_result_count": 0,
+    "last_success": "2026-12-13T15:31:25.841800+00:00",
+    "zero_since": "2026-12-13T15:31:25.841800+00:00"
   },
   "discovery": {
     "alerted_error": false,
@@ -35,14 +52,41 @@
     "last_success": "2026-12-12T22:53:51.948195+00:00",
     "zero_since": null
   },
+  "inmuebles-en-alquiler-141-encontrados": {
+    "alerted_error": false,
+    "alerted_zero": false,
+    "error_since": null,
+    "ever_had_results": true,
+    "last_result_count": 143,
+    "last_success": "2026-12-13T15:32:08.151385+00:00",
+    "zero_since": null
+  },
+  "inversionesgrup-com": {
+    "alerted_error": false,
+    "alerted_zero": false,
+    "error_since": null,
+    "ever_had_results": true,
+    "last_result_count": 9,
+    "last_success": "2026-12-13T15:30:38.838200+00:00",
+    "zero_since": null
+  },
+  "piso-en-carrer-del-clot-en-alquiler": {
+    "alerted_error": false,
+    "alerted_zero": false,
+    "error_since": null,
+    "ever_had_results": true,
+    "last_result_count": 20,
+    "last_success": "2026-12-13T15:29:27.712238+00:00",
+    "zero_since": null
+  },
   "rightplace-es": {
     "alerted_error": false,
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 4,
-    "last_success": "2026-12-10T08:50:36.749409+00:00",
-    "zero_since": null
+    "last_result_count": 0,
+    "last_success": "2026-12-13T15:28:31.215170+00:00",
+    "zero_since": "2026-12-13T15:28:31.215170+00:00"
   },
   "selekta": {
     "alerted_error": false,
@@ -51,6 +95,15 @@
     "ever_had_results": true,
     "last_result_count": 5,
     "last_success": "2026-12-13T14:56:56.405849+00:00",
+    "zero_since": null
+  },
+  "urbanegroup-es": {
+    "alerted_error": false,
+    "alerted_zero": false,
+    "error_since": null,
+    "ever_had_results": true,
+    "last_result_count": 2,
+    "last_success": "2026-12-13T15:32:06.210314+00:00",
     "zero_since": null
   }
 }

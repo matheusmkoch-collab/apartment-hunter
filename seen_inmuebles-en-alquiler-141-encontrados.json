@@ -1,0 +1,37 @@
+{
+  "https://www.guinotprunera.com/es/alquiler/ref-31133": {
+    "first_seen": "2026-12-13T15:32:12.235004+00:00",
+    "last_seen": "2026-12-13T15:32:12.235004+00:00",
+    "price": null
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-31741": {
+    "first_seen": "2026-12-13T15:32:11.630117+00:00",
+    "last_seen": "2026-12-13T15:32:11.630117+00:00",
+    "price": 100.0
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-31743": {
+    "first_seen": "2026-12-13T15:32:10.547593+00:00",
+    "last_seen": "2026-12-13T15:32:10.547593+00:00",
+    "price": 110.0
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-31744": {
+    "first_seen": "2026-12-13T15:32:11.089527+00:00",
+    "last_seen": "2026-12-13T15:32:11.089527+00:00",
+    "price": 110.0
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-31746": {
+    "first_seen": "2026-12-13T15:32:10.008801+00:00",
+    "last_seen": "2026-12-13T15:32:10.008801+00:00",
+    "price": 110.0
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-33020": {
+    "first_seen": "2026-12-13T15:32:09.456450+00:00",
+    "last_seen": "2026-12-13T15:32:09.456450+00:00",
+    "price": 110.0
+  },
+  "https://www.guinotprunera.com/es/alquiler/ref-33642": {
+    "first_seen": "2026-12-13T15:32:08.853800+00:00",
+    "last_seen": "2026-12-13T15:32:08.853800+00:00",
+    "price": 1250.0
+  }
+}
