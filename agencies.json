@@ -70,5 +70,21 @@
     "href_pattern": "/es/alquiler/",
     "crawl_delay_seconds": 2,
     "slug": "inmuebles-en-alquiler-141-encontrados"
+  },
+  {
+    "name": "Habitabarcelona.Com",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://habitabarcelona.com/sitemap_index.xml",
+    "url_pattern": "alquiler",
+    "crawl_delay_seconds": 2,
+    "slug": "habitabarcelona-com"
+  },
+  {
+    "name": "Propiedades para alquilar en Gòtic, Barcelona, Espanya",
+    "scraper_type": "generic",
+    "list_url": "https://search.savills.com/gb/es/lista/propiedades-para-alquilar/espana/barcelona/gotic?IsRemoved=yes",
+    "href_pattern": "/gb/es/detalle\\-inmueble/",
+    "crawl_delay_seconds": 2,
+    "slug": "propiedades-para-alquilar-en-g-tic-barcelona-espanya"
   }
 ]

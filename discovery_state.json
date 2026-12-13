@@ -40,9 +40,29 @@
       "reason": "generic: could not fetch page (HTTPSConnectionPool(host='barcelona.infoisinfo.es', port=443): Max retries exceeded with url: /busqueda/inmobiliaria/b/eixample (Caused by NameResolutionError(\"HTTPSConnection(host='barcelona.infoisinfo.es', port=443): Failed to resolve 'barcelona.infoisinfo.es' ([Errno -2] Name or service not known)\"))); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "barcelona2.tecnocasa.es": {
+      "checked_at": "2026-12-13T22:28:53.858095+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "barcelona21.tecnocasa.es": {
       "checked_at": "2026-12-12T00:05:31.405223+00:00",
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "barcelona5.tecnocasa.es": {
+      "checked_at": "2026-12-13T22:29:27.668202+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "barcelona82.tecnocasa.es": {
+      "checked_at": "2026-12-13T22:29:47.215129+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "barcelonetapremium.com": {
+      "checked_at": "2026-12-13T22:30:48.889792+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 1 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "barnaquatre.com": {
@@ -190,6 +210,11 @@
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "gonzalezmartinezinmobiliaria.es": {
+      "checked_at": "2026-12-13T22:29:39.274471+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: 9 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "gralen.es": {
       "checked_at": "2026-12-09T21:24:51.059505+00:00",
       "reason": "robots.txt disallows this page",
@@ -204,6 +229,11 @@
       "checked_at": "2026-12-12T22:53:07.958229+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
+    },
+    "habitabarcelona.com": {
+      "agency_slug": "habitabarcelona-com",
+      "checked_at": "2026-12-13T22:30:11.520313+00:00",
+      "status": "added"
     },
     "habitania.com": {
       "checked_at": "2026-12-10T23:42:01.423092+00:00",
@@ -255,6 +285,11 @@
       "reason": "robots.txt disallows this page",
       "status": "rejected"
     },
+    "nitia.es": {
+      "checked_at": "2026-12-13T22:29:16.868300+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "nolimitsbarceloneta.es": {
       "checked_at": "2026-12-12T00:05:25.334006+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: 2 URL(s) mentioned rental keywords, but only 1/2 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
@@ -283,6 +318,11 @@
     "pedroochoa.com": {
       "checked_at": "2026-12-12T00:05:05.768754+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "plumguide.com": {
+      "checked_at": "2026-12-13T22:30:17.446512+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://www.plumguide.com/d/es-barcelona-el--born-ciutat--vella/apartments); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "ppartnersgroup.com": {
@@ -334,6 +374,11 @@
       "checked_at": "2026-12-10T23:44:48.755025+00:00",
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
+    },
+    "search.savills.com": {
+      "agency_slug": "propiedades-para-alquilar-en-g-tic-barcelona-espanya",
+      "checked_at": "2026-12-13T22:30:14.289315+00:00",
+      "status": "added"
     },
     "seeki.eu": {
       "checked_at": "2026-12-12T00:06:19.610223+00:00",
@@ -399,7 +444,12 @@
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: only 2 plausible listing card(s) found",
       "status": "rejected"
+    },
+    "zonapisos.cat": {
+      "checked_at": "2026-12-13T22:30:01.907335+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
     }
   },
-  "query_index": 36
+  "query_index": 0
 }
