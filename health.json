@@ -1,7 +1,7 @@
 {
   "agenciabcn-com": {
     "alerted_error": false,
-    "alerted_zero": false,
+    "alerted_zero": true,
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
@@ -14,7 +14,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 61,
-    "last_success": "2026-12-13T14:57:08.723182+00:00",
+    "last_success": "2026-12-14T05:33:50.416609+00:00",
     "zero_since": null
   },
   "bcnliving-es": {
@@ -81,7 +81,7 @@
   },
   "rightplace-es": {
     "alerted_error": false,
-    "alerted_zero": false,
+    "alerted_zero": true,
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
@@ -94,7 +94,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 5,
-    "last_success": "2026-12-13T14:56:56.405849+00:00",
+    "last_success": "2026-12-14T05:33:38.981431+00:00",
     "zero_since": null
   },
   "urbanegroup-es": {
