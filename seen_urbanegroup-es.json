@@ -1,1 +1,22 @@
-{}
+{
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sagrada-familia-barcelona": {
+    "first_seen": "2026-12-15T19:47:11.899500+00:00",
+    "last_seen": "2026-12-15T19:47:11.899500+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sant-marti-barcelona": {
+    "first_seen": "2026-12-15T19:47:10.824435+00:00",
+    "last_seen": "2026-12-15T19:47:10.824435+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sagrada-familia-barcelona": {
+    "first_seen": "2026-12-15T19:47:11.417613+00:00",
+    "last_seen": "2026-12-15T19:47:11.417613+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sant-marti-barcelona": {
+    "first_seen": "2026-12-15T19:47:10.391928+00:00",
+    "last_seen": "2026-12-15T19:47:10.391928+00:00",
+    "price": 100.0
+  }
+}

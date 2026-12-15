@@ -95,6 +95,15 @@
   "https://habitabarcelona.com/alquileres": {
     "checked_at": "2026-12-14T05:54:15.190163+00:00"
   },
+  "https://habitabarcelona.com/alquileres/casa-5-hab-costa-brava-amt-argent": {
+    "checked_at": "2026-12-15T19:47:22.229879+00:00"
+  },
+  "https://habitabarcelona.com/alquileres/casa-5-hab-sarria-sant-gervasi-ac-pal28": {
+    "checked_at": "2026-12-15T19:47:27.565666+00:00"
+  },
+  "https://habitabarcelona.com/alquileres/casa-7-hab-sarria-ac-sant": {
+    "checked_at": "2026-12-15T19:47:24.882056+00:00"
+  },
   "https://habitabarcelona.com/alquileres/oficina-sarria-sant-gervasi-ao-mune": {
     "checked_at": "2026-12-14T05:54:19.880382+00:00"
   },
@@ -104,11 +113,17 @@
   "https://habitabarcelona.com/alquileres/piso-1-hab-lantiga-esquerra-de-leixample-a-mall31b": {
     "checked_at": "2026-12-14T05:54:36.591012+00:00"
   },
+  "https://habitabarcelona.com/alquileres/piso-1-hab-vila-de-gracia-amt-joa3": {
+    "checked_at": "2026-12-15T19:47:30.105731+00:00"
+  },
   "https://habitabarcelona.com/alquileres/piso-2-hab-el-gotic-amt-rosa42": {
     "checked_at": "2026-12-14T05:54:34.277496+00:00"
   },
   "https://habitabarcelona.com/alquileres/piso-2-hab-el-poble-sec-parc-de-montjuic-amto-bla41": {
     "checked_at": "2026-12-14T05:54:41.235747+00:00"
+  },
+  "https://habitabarcelona.com/alquileres/piso-2-hab-la-dreta-de-leixample-amt-ron41": {
+    "checked_at": "2026-12-15T19:47:19.548699+00:00"
   },
   "https://habitabarcelona.com/alquileres/piso-2-hab-la-nova-esquerra-de-leixample-amt-ent52": {
     "checked_at": "2026-12-14T05:54:48.705746+00:00"
@@ -127,6 +142,9 @@
   },
   "https://habitabarcelona.com/alquileres/piso-3-hab-la-dreta-de-leixample-amt-baie2": {
     "checked_at": "2026-12-14T05:54:24.719004+00:00"
+  },
+  "https://habitabarcelona.com/alquileres/piso-3-hab-sant-gervasi-galvany-a-lafb21": {
+    "checked_at": "2026-12-15T19:47:17.195250+00:00"
   },
   "https://habitabarcelona.com/alquileres/piso-4-hab-sant-gervasi-la-bonanova-a-cas32": {
     "checked_at": "2026-12-14T05:54:46.262379+00:00"
@@ -359,6 +377,51 @@
   "https://www.carolinamarti.es/eixample-dret/piso-con-balcon-y-vistas-en-alquiler-en-passeig-de-gracia": {
     "checked_at": "2026-12-14T05:52:21.843347+00:00"
   },
+  "https://www.carolinamarti.es/eixample-dret/piso-con-chimenea-en-alquiler-en-la-dreta-de-leixample-barcelona": {
+    "checked_at": "2026-12-15T19:44:38.950410+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-con-terraza-en-alquiler-en-la-dreta-de-leixample": {
+    "checked_at": "2026-12-15T19:44:41.770587+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-de-alquiler-junto-la-pedrera-y-paseo-de-gracia": {
+    "checked_at": "2026-12-15T19:44:44.641781+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-en-alquiler-con-terraza-en-la-dreta-de-leixample-barcelona": {
+    "checked_at": "2026-12-15T19:44:47.505053+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-en-alquiler-en-calle-girona": {
+    "checked_at": "2026-12-15T19:44:50.191402+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-exclusivo-con-vistas-a-la-pedrera-en-alquiler": {
+    "checked_at": "2026-12-15T19:44:53.062749+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-reformado-en-alquiler-en-la-dreta-de-leixample-barcelona": {
+    "checked_at": "2026-12-15T19:44:56.014438+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/piso-reformado-en-finca-regia-en-alquiler-en-rambla-cataluna-eixample": {
+    "checked_at": "2026-12-15T19:44:58.799648+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-dret/residencia-de-lujo-en-alquiler-en-mandarin-oriental-residences": {
+    "checked_at": "2026-12-15T19:45:01.486531+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-esquerra/alquiler-en-carrer-de-casanova-piso-de-2-dormitorios-despacho-en-leixample-barcelona": {
+    "checked_at": "2026-12-15T19:45:04.006428+00:00"
+  },
+  "https://www.carolinamarti.es/eixample-esquerra/piso-en-alquiler-en-eixample-esquerra-barcelona-luminoso-amplio-y-con-terraza-en-finca-modernista": {
+    "checked_at": "2026-12-15T19:45:06.537336+00:00"
+  },
+  "https://www.carolinamarti.es/el-born/piso-con-balcon-en-alquiler-en-el-raval-ciutat-vella": {
+    "checked_at": "2026-12-15T19:45:09.606920+00:00"
+  },
+  "https://www.carolinamarti.es/el-born/piso-en-alquiler-con-balcon-en-el-centro-de-barcelona-2-habitaciones-y-luz-natural": {
+    "checked_at": "2026-12-15T19:45:12.438346+00:00"
+  },
+  "https://www.carolinamarti.es/el-born/piso-en-alquiler-con-terraza-en-el-centro-de-barcelona-luminoso-y-en-excelente-estado": {
+    "checked_at": "2026-12-15T19:45:14.963514+00:00"
+  },
+  "https://www.carolinamarti.es/el-clot/piso-de-alquiler-temporal-en-el-barrio-del-clot": {
+    "checked_at": "2026-12-15T19:45:17.755630+00:00"
+  },
   "https://www.carolinamarti.es/piso-en-alquiler-en-gracia-2-habitaciones-balcon-y-mucha-luz-natural": {
     "checked_at": "2026-12-13T15:28:47.432006+00:00"
   },
@@ -533,6 +596,9 @@
   "https://www.inversionesgrup.com/los-cambios-en-el-alquiler-de-temporada-y-habitaciones-en-catalunya/?lang=en": {
     "checked_at": "2026-12-13T15:30:00.586334+00:00"
   },
+  "https://www.inversionesgrup.com/properties/alquiler-de-local-en-calle-de-calabria/?lang=en": {
+    "checked_at": "2026-12-15T19:45:29.937761+00:00"
+  },
   "https://www.inversionesgrup.com/properties/alquiler-de-oficina-en-plaza-de-catalunya/?lang=en": {
     "checked_at": "2026-12-13T15:30:09.281894+00:00"
   },
@@ -542,23 +608,65 @@
   "https://www.inversionesgrup.com/propiedad/alquiler-de-oficina-en-plaza-de-catalunya/": {
     "checked_at": "2026-12-13T15:30:13.609513+00:00"
   },
+  "https://www.inversionesgrup.com/propiedad/edificio-corporativo-de-oficinas-en-el-barrio-de-sant-gervasi-de-barcelona-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:38.161204+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/gran-oficina-diafana-en-plena-avinguda-diagonal-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:41.928331+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/gran-oficina-en-eixample-en-edificio-comercial-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:34.108900+00:00"
+  },
   "https://www.inversionesgrup.com/propiedad/local-colocal-comercial-en-alquiler-para-reformar-sagrada-familia-alquiler-comercial/": {
     "checked_at": "2026-12-13T15:30:30.333149+00:00"
   },
   "https://www.inversionesgrup.com/propiedad/local-comercial-en-sagrada-familia-alquiler-comercial/": {
     "checked_at": "2026-12-13T15:30:34.503083+00:00"
   },
+  "https://www.inversionesgrup.com/propiedad/moderna-oficina-en-comte-urgell-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:46:24.330487+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-con-consejeria-24h-en-eixample-alquiler/": {
+    "checked_at": "2026-12-15T19:46:01.166086+00:00"
+  },
   "https://www.inversionesgrup.com/propiedad/oficina-de-alquiler-en-la-dreta-de-leixample/": {
     "checked_at": "2026-12-13T15:30:18.026143+00:00"
   },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-alquiler-en-carrer-de-sepulveda/": {
+    "checked_at": "2026-12-15T19:46:12.652284+00:00"
+  },
   "https://www.inversionesgrup.com/propiedad/oficina-en-alquiler-en-pau-claris-con-terraza/": {
     "checked_at": "2026-12-13T15:30:05.062803+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-alquiler-en-plena-rambla-catalunya-con-terraza-privada-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:46:04.906013+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-avenida-diagonal-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:53.474937+00:00"
   },
   "https://www.inversionesgrup.com/propiedad/oficina-en-barcelona-zona-la-nova-esquerra-de-leixample-alquiler/": {
     "checked_at": "2026-12-13T15:30:25.907329+00:00"
   },
   "https://www.inversionesgrup.com/propiedad/oficina-en-barcelona-zona-sants-alquiler/": {
     "checked_at": "2026-12-13T15:30:21.968088+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-comte-borell-luminosa-y-diafana-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:57.325962+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-edicifio-de-oficinas-en-la-nova-ezquerra-de-leixample-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:45.663854+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-en-edificio-comercial-en-gran-via-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:45:49.574277+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-moderna-en-la-nova-esquerra-de-leixample-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:46:20.401289+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-recientemente-remodelada-en-alquiler-en-rambla-catalunya-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:46:16.723503+00:00"
+  },
+  "https://www.inversionesgrup.com/propiedad/oficina-reformada-diafana-y-luminosa-en-sant-antoni-alquiler-comercial/": {
+    "checked_at": "2026-12-15T19:46:08.790983+00:00"
   },
   "https://www.inversionesgrup.com/regulacion-del-precio-del-alquiler-que-dia-entra-en-vigor-quien-lo-controlara/": {
     "checked_at": "2026-12-13T15:29:52.339800+00:00"
@@ -614,11 +722,20 @@
   "https://www.urbanegroup.es/pisos-en-alquiler-en-barcelona": {
     "checked_at": "2026-12-14T05:53:45.728210+00:00"
   },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-barrio-gotico-barcelona": {
+    "checked_at": "2026-12-15T19:47:00.023328+00:00"
+  },
   "https://www.urbanegroup.es/pisos-en-alquiler-en-ciutat-vella-barcelona": {
     "checked_at": "2026-12-14T05:53:50.649553+00:00"
   },
   "https://www.urbanegroup.es/pisos-en-alquiler-en-eixample-barcelona": {
     "checked_at": "2026-12-14T05:53:56.082865+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-eixample-derecha-barcelona": {
+    "checked_at": "2026-12-15T19:46:55.169400+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-el-raval-barcelona": {
+    "checked_at": "2026-12-15T19:47:04.910276+00:00"
   },
   "https://www.urbanegroup.es/pisos-en-alquiler-en-gracia-barcelona": {
     "checked_at": "2026-12-14T05:54:01.330494+00:00"
@@ -626,8 +743,26 @@
   "https://www.urbanegroup.es/pisos-en-alquiler-en-horta-guinardo-barcelona": {
     "checked_at": "2026-12-14T05:54:06.809652+00:00"
   },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sagrada-familia-barcelona": {
+    "checked_at": "2026-12-15T19:47:09.795554+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sant-andreu-barcelona": {
+    "checked_at": "2026-12-15T19:46:35.312375+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sant-marti-barcelona": {
+    "checked_at": "2026-12-15T19:46:40.126265+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sants-montjuic-barcelona": {
+    "checked_at": "2026-12-15T19:46:44.967023+00:00"
+  },
+  "https://www.urbanegroup.es/pisos-en-alquiler-en-sarria-sant-gervasi-barcelona": {
+    "checked_at": "2026-12-15T19:46:49.801949+00:00"
+  },
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-barcelona": {
     "checked_at": "2026-12-14T05:53:42.831231+00:00"
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-barrio-gotico-barcelona": {
+    "checked_at": "2026-12-15T19:46:57.591533+00:00"
   },
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-ciutat-vella-barcelona": {
     "checked_at": "2026-12-14T05:53:48.210526+00:00"
@@ -635,14 +770,32 @@
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-eixample-barcelona": {
     "checked_at": "2026-12-14T05:53:53.194102+00:00"
   },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-eixample-derecha-barcelona": {
+    "checked_at": "2026-12-15T19:46:52.429785+00:00"
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-el-raval-barcelona": {
+    "checked_at": "2026-12-15T19:47:02.480172+00:00"
+  },
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-gracia-barcelona": {
     "checked_at": "2026-12-14T05:53:58.860744+00:00"
   },
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-horta-guinardo-barcelona": {
     "checked_at": "2026-12-14T05:54:04.277325+00:00"
   },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sagrada-familia-barcelona": {
+    "checked_at": "2026-12-15T19:47:07.351280+00:00"
+  },
   "https://www.urbanegroup.es/propiedades-en-alquiler-en-sant-andreu-barcelona": {
     "checked_at": "2026-12-14T05:54:09.300006+00:00"
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sant-marti-barcelona": {
+    "checked_at": "2026-12-15T19:46:37.716438+00:00"
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sants-montjuic-barcelona": {
+    "checked_at": "2026-12-15T19:46:42.547688+00:00"
+  },
+  "https://www.urbanegroup.es/propiedades-en-alquiler-en-sarria-sant-gervasi-barcelona": {
+    "checked_at": "2026-12-15T19:46:47.385186+00:00"
   },
   "https://www.urbanegroup.es/ru/novosti/alquila-tu-propiedad-precios-medios-y-tarifas-de-alquiler-de-apartamentos-en-barcelona": {
     "checked_at": "2026-12-13T15:32:01.322435+00:00"

@@ -5,7 +5,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-14T05:51:38.832949+00:00",
+    "last_success": "2026-12-15T19:44:34.718876+00:00",
     "zero_since": "2026-12-13T15:28:43.084207+00:00"
   },
   "aproperties": {
@@ -19,11 +19,11 @@
   },
   "bcnliving-es": {
     "alerted_error": false,
-    "alerted_zero": false,
+    "alerted_zero": true,
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-14T05:51:35.535162+00:00",
+    "last_success": "2026-12-15T19:44:31.660370+00:00",
     "zero_since": "2026-12-14T05:51:35.535162+00:00"
   },
   "carolinamarti-es": {
@@ -31,8 +31,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 13,
-    "last_success": "2026-12-14T05:52:21.843374+00:00",
+    "last_result_count": 15,
+    "last_success": "2026-12-15T19:45:17.755656+00:00",
     "zero_since": null
   },
   "cascanticbcn-com": {
@@ -40,9 +40,9 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 1,
-    "last_success": "2026-12-14T05:53:27.999228+00:00",
-    "zero_since": null
+    "last_result_count": 0,
+    "last_success": "2026-12-15T19:46:31.730485+00:00",
+    "zero_since": "2026-12-15T19:46:31.730485+00:00"
   },
   "discovery": {
     "alerted_error": false,
@@ -58,8 +58,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 13,
-    "last_success": "2026-12-14T05:54:48.705811+00:00",
+    "last_result_count": 6,
+    "last_success": "2026-12-15T19:47:30.105817+00:00",
     "zero_since": null
   },
   "inmuebles-en-alquiler-141-encontrados": {
@@ -67,26 +67,28 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 143,
-    "last_success": "2026-12-14T05:54:11.700487+00:00",
+    "last_result_count": 144,
+    "last_success": "2026-12-15T19:47:13.389423+00:00",
     "zero_since": null
   },
   "inversionesgrup-com": {
     "alerted_error": false,
     "alerted_zero": false,
-    "error_since": "2026-12-14T05:52:43.636838+00:00",
+    "error_since": null,
     "ever_had_results": true,
     "last_error": "HTTPSConnectionPool(host='www.inversionesgrup.com', port=443): Max retries exceeded with url: /sitemap_index.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.inversionesgrup.com', port=443) at 0x772881b5a5a0>, 'Connection to www.inversionesgrup.com timed out. (connect timeout=20)'))",
     "last_error_at": "2026-12-14T05:52:43.636838+00:00",
-    "last_result_count": 9,
-    "last_success": "2026-12-13T15:30:38.838200+00:00",
+    "last_result_count": 15,
+    "last_success": "2026-12-15T19:46:24.330517+00:00",
     "zero_since": null
   },
   "piso-en-carrer-del-clot-en-alquiler": {
     "alerted_error": false,
     "alerted_zero": false,
-    "error_since": null,
+    "error_since": "2026-12-15T19:45:17.971073+00:00",
     "ever_had_results": true,
+    "last_error": "403 Client Error: Forbidden for url: https://casas.waa2.es/alquiler/piso-en-carrer-del-clot-el",
+    "last_error_at": "2026-12-15T19:45:17.971073+00:00",
     "last_result_count": 20,
     "last_success": "2026-12-14T05:52:23.404664+00:00",
     "zero_since": null
@@ -97,7 +99,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 4,
-    "last_success": "2026-12-14T05:54:49.004350+00:00",
+    "last_success": "2026-12-15T19:47:30.814910+00:00",
     "zero_since": null
   },
   "rightplace-es": {
@@ -106,7 +108,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-14T05:51:30.135085+00:00",
+    "last_success": "2026-12-15T19:44:26.970032+00:00",
     "zero_since": "2026-12-13T15:28:31.215170+00:00"
   },
   "selekta": {
@@ -123,8 +125,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 11,
-    "last_success": "2026-12-14T05:54:09.300030+00:00",
+    "last_result_count": 15,
+    "last_success": "2026-12-15T19:47:09.795578+00:00",
     "zero_since": null
   }
 }
