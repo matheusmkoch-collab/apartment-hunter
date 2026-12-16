@@ -1,1 +1,12 @@
-{}
+{
+  "https://www.homehunter.es/en/barcelona/el-camp-en-grassot-gracia-nova/65-sqm-flat-for-rent-in-el-camp-d-en-grassot-i-gracia-nova-barcelona": {
+    "first_seen": "2026-12-16T19:27:23.190105+00:00",
+    "last_seen": "2026-12-16T19:27:23.190105+00:00",
+    "price": 1249.0
+  },
+  "https://www.homehunter.es/en/barcelona/el-poblenou/127-sqm-commercial-for-rent-in-el-poblenou-barcelona": {
+    "first_seen": "2026-12-16T19:27:23.615725+00:00",
+    "last_seen": "2026-12-16T19:27:23.615725+00:00",
+    "price": 1250.0
+  }
+}

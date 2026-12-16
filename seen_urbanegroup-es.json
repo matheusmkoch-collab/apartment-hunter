@@ -34,9 +34,84 @@
     "last_seen": "2026-12-16T09:02:26.416754+00:00",
     "price": 100.0
   },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-eixample-barcelona": {
+    "first_seen": "2026-12-16T19:26:32.505431+00:00",
+    "last_seen": "2026-12-16T19:26:32.505431+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-gracia-barcelona": {
+    "first_seen": "2026-12-16T19:26:33.408011+00:00",
+    "last_seen": "2026-12-16T19:26:33.408011+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-horta-guinardo-barcelona": {
+    "first_seen": "2026-12-16T19:26:34.362571+00:00",
+    "last_seen": "2026-12-16T19:26:34.362571+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sant-andreu-barcelona": {
+    "first_seen": "2026-12-16T19:26:35.434759+00:00",
+    "last_seen": "2026-12-16T19:26:35.434759+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sant-marti-barcelona": {
+    "first_seen": "2026-12-16T19:26:36.424785+00:00",
+    "last_seen": "2026-12-16T19:26:36.424785+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sants-montjuic-barcelona": {
+    "first_seen": "2026-12-16T19:26:37.256208+00:00",
+    "last_seen": "2026-12-16T19:26:37.256208+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sarria-sant-gervasi-barcelona": {
+    "first_seen": "2026-12-16T19:26:38.354900+00:00",
+    "last_seen": "2026-12-16T19:26:38.354900+00:00",
+    "price": 100.0
+  },
   "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-ciutat-vella-barcelona": {
     "first_seen": "2026-12-16T09:02:26.062906+00:00",
     "last_seen": "2026-12-16T09:02:26.062906+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-eixample-barcelona": {
+    "first_seen": "2026-12-16T19:26:32.057481+00:00",
+    "last_seen": "2026-12-16T19:26:32.057481+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-eixample-derecha-barcelona": {
+    "first_seen": "2026-12-16T19:26:38.758475+00:00",
+    "last_seen": "2026-12-16T19:26:38.758475+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-gracia-barcelona": {
+    "first_seen": "2026-12-16T19:26:32.960786+00:00",
+    "last_seen": "2026-12-16T19:26:32.960786+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-horta-guinardo-barcelona": {
+    "first_seen": "2026-12-16T19:26:33.912877+00:00",
+    "last_seen": "2026-12-16T19:26:33.912877+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sant-andreu-barcelona": {
+    "first_seen": "2026-12-16T19:26:34.825168+00:00",
+    "last_seen": "2026-12-16T19:26:34.825168+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sant-marti-barcelona": {
+    "first_seen": "2026-12-16T19:26:35.914767+00:00",
+    "last_seen": "2026-12-16T19:26:35.914767+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sants-montjuic-barcelona": {
+    "first_seen": "2026-12-16T19:26:36.846653+00:00",
+    "last_seen": "2026-12-16T19:26:36.846653+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sarria-sant-gervasi-barcelona": {
+    "first_seen": "2026-12-16T19:26:37.808140+00:00",
+    "last_seen": "2026-12-16T19:26:37.808140+00:00",
     "price": 100.0
   }
 }
