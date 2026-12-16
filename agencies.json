@@ -86,5 +86,13 @@
     "href_pattern": "/gb/es/detalle\\-inmueble/",
     "crawl_delay_seconds": 2,
     "slug": "propiedades-para-alquilar-en-g-tic-barcelona-espanya"
+  },
+  {
+    "name": "Homehunter.Es",
+    "scraper_type": "sitemap",
+    "sitemap_url": "https://www.homehunter.es/sitemap.xml",
+    "url_pattern": "-rent-",
+    "crawl_delay_seconds": 2,
+    "slug": "homehunter-es"
   }
 ]

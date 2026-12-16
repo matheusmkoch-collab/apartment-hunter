@@ -240,6 +240,11 @@
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "homehunter.es": {
+      "agency_slug": "homehunter-es",
+      "checked_at": "2026-12-16T02:45:38.332619+00:00",
+      "status": "added"
+    },
     "immobarcelo.es": {
       "checked_at": "2026-12-09T20:43:48.576598+00:00",
       "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://immobarcelo.es/); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
@@ -330,6 +335,11 @@
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: 644 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "properstar.com.do": {
+      "checked_at": "2026-12-16T02:45:42.130056+00:00",
+      "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://www.properstar.com.do/espana/gracia/alquiler/piso/amuebladas?p=53); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "puntohabitat.es": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: sitemap found but only 0 rental-looking URL(s)",
@@ -343,6 +353,11 @@
     "reddit.com": {
       "checked_at": "2026-12-09T20:44:01.081268+00:00",
       "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "redpiso.es": {
+      "checked_at": "2026-12-16T02:45:27.589173+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: 317 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "remax.es": {
@@ -451,5 +466,5 @@
       "status": "rejected"
     }
   },
-  "query_index": 0
+  "query_index": 24
 }
