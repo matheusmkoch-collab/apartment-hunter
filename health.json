@@ -13,8 +13,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 59,
-    "last_success": "2026-12-16T07:57:29.836555+00:00",
+    "last_result_count": 58,
+    "last_success": "2026-12-16T18:50:30.457433+00:00",
     "zero_since": null
   },
   "bcnliving-es": {
@@ -126,7 +126,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 5,
-    "last_success": "2026-12-16T07:57:23.286660+00:00",
+    "last_success": "2026-12-16T18:50:23.873672+00:00",
     "zero_since": null
   },
   "urbanegroup-es": {
