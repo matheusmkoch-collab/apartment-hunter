@@ -29,6 +29,21 @@
     "last_seen": "2026-12-15T19:47:10.391928+00:00",
     "price": 100.0
   },
+  "https://www.urbanegroup.es/ru/aticos-en-alquiler-en-barcelona": {
+    "first_seen": "2026-12-17T07:03:47.963579+00:00",
+    "last_seen": "2026-12-17T07:03:47.963579+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/aticos-en-alquiler-en-ciutat-vella-barcelona": {
+    "first_seen": "2026-12-17T07:03:55.032568+00:00",
+    "last_seen": "2026-12-17T07:03:55.032568+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-barrio-gotico-barcelona": {
+    "first_seen": "2026-12-17T07:03:44.193542+00:00",
+    "last_seen": "2026-12-17T07:03:44.193542+00:00",
+    "price": 100.0
+  },
   "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-ciutat-vella-barcelona": {
     "first_seen": "2026-12-16T09:02:26.416754+00:00",
     "last_seen": "2026-12-16T09:02:26.416754+00:00",
@@ -39,6 +54,16 @@
     "last_seen": "2026-12-16T19:26:32.505431+00:00",
     "price": 100.0
   },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-eixample-derecha-barcelona": {
+    "first_seen": "2026-12-17T07:03:43.289475+00:00",
+    "last_seen": "2026-12-17T07:03:43.289475+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-el-born-barcelona": {
+    "first_seen": "2026-12-17T07:03:46.026826+00:00",
+    "last_seen": "2026-12-17T07:03:46.026826+00:00",
+    "price": 100.0
+  },
   "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-gracia-barcelona": {
     "first_seen": "2026-12-16T19:26:33.408011+00:00",
     "last_seen": "2026-12-16T19:26:33.408011+00:00",
@@ -47,6 +72,21 @@
   "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-horta-guinardo-barcelona": {
     "first_seen": "2026-12-16T19:26:34.362571+00:00",
     "last_seen": "2026-12-16T19:26:34.362571+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-poble-sec-barcelona": {
+    "first_seen": "2026-12-17T07:03:46.812253+00:00",
+    "last_seen": "2026-12-17T07:03:46.812253+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-poblenou-barcelona": {
+    "first_seen": "2026-12-17T07:03:47.569485+00:00",
+    "last_seen": "2026-12-17T07:03:47.569485+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sagrada-familia-barcelona": {
+    "first_seen": "2026-12-17T07:03:45.164066+00:00",
+    "last_seen": "2026-12-17T07:03:45.164066+00:00",
     "price": 100.0
   },
   "https://www.urbanegroup.es/ru/pisos-en-alquiler-en-sant-andreu-barcelona": {
@@ -69,6 +109,11 @@
     "last_seen": "2026-12-16T19:26:38.354900+00:00",
     "price": 100.0
   },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-barrio-gotico-barcelona": {
+    "first_seen": "2026-12-17T07:03:43.727343+00:00",
+    "last_seen": "2026-12-17T07:03:43.727343+00:00",
+    "price": 100.0
+  },
   "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-ciutat-vella-barcelona": {
     "first_seen": "2026-12-16T09:02:26.062906+00:00",
     "last_seen": "2026-12-16T09:02:26.062906+00:00",
@@ -84,6 +129,11 @@
     "last_seen": "2026-12-16T19:26:38.758475+00:00",
     "price": 100.0
   },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-el-born-barcelona": {
+    "first_seen": "2026-12-17T07:03:45.601308+00:00",
+    "last_seen": "2026-12-17T07:03:45.601308+00:00",
+    "price": 100.0
+  },
   "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-gracia-barcelona": {
     "first_seen": "2026-12-16T19:26:32.960786+00:00",
     "last_seen": "2026-12-16T19:26:32.960786+00:00",
@@ -92,6 +142,21 @@
   "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-horta-guinardo-barcelona": {
     "first_seen": "2026-12-16T19:26:33.912877+00:00",
     "last_seen": "2026-12-16T19:26:33.912877+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-poble-sec-barcelona": {
+    "first_seen": "2026-12-17T07:03:46.422136+00:00",
+    "last_seen": "2026-12-17T07:03:46.422136+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-poblenou-barcelona": {
+    "first_seen": "2026-12-17T07:03:47.211646+00:00",
+    "last_seen": "2026-12-17T07:03:47.211646+00:00",
+    "price": 100.0
+  },
+  "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sagrada-familia-barcelona": {
+    "first_seen": "2026-12-17T07:03:44.684744+00:00",
+    "last_seen": "2026-12-17T07:03:44.684744+00:00",
     "price": 100.0
   },
   "https://www.urbanegroup.es/ru/propiedades-en-alquiler-en-sant-andreu-barcelona": {

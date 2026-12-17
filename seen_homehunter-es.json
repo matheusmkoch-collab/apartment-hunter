@@ -8,5 +8,20 @@
     "first_seen": "2026-12-16T19:27:23.615725+00:00",
     "last_seen": "2026-12-16T19:27:23.615725+00:00",
     "price": 1250.0
+  },
+  "https://www.homehunter.es/en/barcelona/les-corts/thh3822-90-sqm-commercial-for-rent-in-les-corts-barcelona": {
+    "first_seen": "2026-12-17T07:04:41.459813+00:00",
+    "last_seen": "2026-12-17T07:04:41.459813+00:00",
+    "price": 1068.0
+  },
+  "https://www.homehunter.es/en/barcelona/sarria-sant-gervasi/54-sqm-flat-with-terrace-for-rent-in-sarria-barcelona": {
+    "first_seen": "2026-12-17T07:04:41.846358+00:00",
+    "last_seen": "2026-12-17T07:04:41.846358+00:00",
+    "price": 1169.0
+  },
+  "https://www.homehunter.es/en/barcelona/sarria-sant-gervasi/56-sqm-commercial-for-rent-in-sarria-barcelona": {
+    "first_seen": "2026-12-17T07:04:42.255275+00:00",
+    "last_seen": "2026-12-17T07:04:42.255275+00:00",
+    "price": 1190.0
   }
 }
