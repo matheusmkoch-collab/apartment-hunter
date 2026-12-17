@@ -5,7 +5,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:02:08.184922+00:00",
+    "last_success": "2026-12-17T14:20:32.737554+00:00",
     "zero_since": "2026-12-13T15:28:43.084207+00:00"
   },
   "aproperties": {
@@ -23,7 +23,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:02:05.936143+00:00",
+    "last_success": "2026-12-17T14:20:30.751431+00:00",
     "zero_since": "2026-12-14T05:51:35.535162+00:00"
   },
   "carolinamarti-es": {
@@ -31,8 +31,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 15,
-    "last_success": "2026-12-17T07:02:50.497213+00:00",
+    "last_result_count": 14,
+    "last_success": "2026-12-17T14:21:12.980273+00:00",
     "zero_since": null
   },
   "cascanticbcn-com": {
@@ -41,7 +41,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:03:02.764823+00:00",
+    "last_success": "2026-12-17T14:21:41.812784+00:00",
     "zero_since": "2026-12-15T19:46:31.730485+00:00"
   },
   "discovery": {
@@ -59,7 +59,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:03:57.241511+00:00",
+    "last_success": "2026-12-17T14:21:50.370465+00:00",
     "zero_since": "2026-12-16T09:02:28.282659+00:00"
   },
   "homehunter-es": {
@@ -68,7 +68,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 15,
-    "last_success": "2026-12-17T07:04:41.052698+00:00",
+    "last_success": "2026-12-17T14:22:30.287443+00:00",
     "zero_since": null
   },
   "inmuebles-en-alquiler-141-encontrados": {
@@ -76,8 +76,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 145,
-    "last_success": "2026-12-17T07:03:56.394031+00:00",
+    "last_result_count": 144,
+    "last_success": "2026-12-17T14:21:49.692241+00:00",
     "zero_since": null
   },
   "inversionesgrup-com": {
@@ -88,7 +88,7 @@
     "last_error": "HTTPSConnectionPool(host='www.inversionesgrup.com', port=443): Max retries exceeded with url: /sitemap_index.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.inversionesgrup.com', port=443) at 0x772881b5a5a0>, 'Connection to www.inversionesgrup.com timed out. (connect timeout=20)'))",
     "last_error_at": "2026-12-14T05:52:43.636838+00:00",
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:02:58.649369+00:00",
+    "last_success": "2026-12-17T14:21:38.021282+00:00",
     "zero_since": "2026-12-17T07:02:58.649369+00:00"
   },
   "piso-en-carrer-del-clot-en-alquiler": {
@@ -99,7 +99,7 @@
     "last_error": "403 Client Error: Forbidden for url: https://casas.waa2.es/alquiler/piso-en-carrer-del-clot-el",
     "last_error_at": "2026-12-15T19:45:17.971073+00:00",
     "last_result_count": 20,
-    "last_success": "2026-12-17T07:02:51.453170+00:00",
+    "last_success": "2026-12-17T14:21:14.248535+00:00",
     "zero_since": null
   },
   "propiedades-para-alquilar-en-g-tic-barcelona-espanya": {
@@ -108,7 +108,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 4,
-    "last_success": "2026-12-17T07:03:57.430858+00:00",
+    "last_success": "2026-12-17T14:21:50.917250+00:00",
     "zero_since": null
   },
   "rightplace-es": {
@@ -117,7 +117,7 @@
     "error_since": null,
     "ever_had_results": true,
     "last_result_count": 0,
-    "last_success": "2026-12-17T07:02:01.315545+00:00",
+    "last_success": "2026-12-17T14:20:26.661450+00:00",
     "zero_since": "2026-12-13T15:28:31.215170+00:00"
   },
   "selekta": {
@@ -134,8 +134,8 @@
     "alerted_zero": false,
     "error_since": null,
     "ever_had_results": true,
-    "last_result_count": 15,
-    "last_success": "2026-12-17T07:03:42.720468+00:00",
+    "last_result_count": 2,
+    "last_success": "2026-12-17T14:21:48.053982+00:00",
     "zero_since": null
   }
 }
