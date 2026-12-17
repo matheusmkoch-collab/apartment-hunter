@@ -5,6 +5,11 @@
       "checked_at": "2026-12-09T21:24:48.931935+00:00",
       "status": "added"
     },
+    "agoda.com": {
+      "checked_at": "2026-12-17T00:43:08.112713+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "all4flat.com": {
       "checked_at": "2026-12-10T20:36:43.959859+00:00",
       "reason": "re-validated after discovery_probe.py content-check fix: listing links only share a shallow path ('/products/'), too generic to trust",
@@ -85,6 +90,16 @@
       "checked_at": "2026-12-09T20:44:48.735111+00:00",
       "status": "added"
     },
+    "blaunex.com": {
+      "checked_at": "2026-12-17T00:43:27.370972+00:00",
+      "reason": "robots.txt disallows this page",
+      "status": "rejected"
+    },
+    "booking.com": {
+      "checked_at": "2026-12-17T00:43:04.021177+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "bunikhome.com": {
       "checked_at": "2026-12-10T23:43:10.204657+00:00",
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
@@ -155,6 +170,11 @@
       "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
+    "eixampleflats.com": {
+      "checked_at": "2026-12-17T00:43:24.416359+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "engelvoelkers.com": {
       "checked_at": "2026-12-09T20:43:33.396988+00:00",
       "reason": "robots.txt disallows this page",
@@ -193,6 +213,11 @@
     "finqueselpallars.com": {
       "checked_at": "2026-12-10T23:43:42.705693+00:00",
       "reason": "generic: could not fetch page (403 Client Error: Forbidden for url: https://finqueselpallars.com/ca/tag/inmuebles-les-corts-barcelona-ca/); sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "finquesgarvi.com": {
+      "checked_at": "2026-12-17T00:43:13.487112+00:00",
+      "reason": "generic: only 0 plausible listing card(s) found; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "finquesmarba.com": {
@@ -298,6 +323,11 @@
     "nitia.es": {
       "checked_at": "2026-12-13T22:29:16.868300+00:00",
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap found but only 0 rental-looking URL(s); needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
+    "nn-living.com": {
+      "checked_at": "2026-12-17T00:42:51.590229+00:00",
+      "reason": "generic: only 1 plausible listing card(s) found; sitemap: 6 URL(s) mentioned rental keywords, but only 0/5 sampled pages actually looked like a listing (price + size/bedrooms) -- likely service/category/blog pages, not individual listings; needs a browser (not supported yet) or has no current rental inventory",
       "status": "rejected"
     },
     "nolimitsbarceloneta.es": {
@@ -450,6 +480,11 @@
       "checked_at": "2026-12-12T00:04:42.535732+00:00",
       "status": "added"
     },
+    "urbangrup.es": {
+      "checked_at": "2026-12-17T00:42:59.050467+00:00",
+      "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: no sitemap.xml or sitemap_index.xml found; needs a browser (not supported yet) or has no current rental inventory",
+      "status": "rejected"
+    },
     "viscasillas.com": {
       "checked_at": "2026-12-10T23:44:01.661033+00:00",
       "reason": "generic: listing links only share a shallow path ('/'), too generic to trust; sitemap: sitemap did not parse as XML; needs a browser (not supported yet) or has no current rental inventory",
@@ -486,5 +521,5 @@
       "status": "rejected"
     }
   },
-  "query_index": 48
+  "query_index": 12
 }
